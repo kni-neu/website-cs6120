@@ -296,6 +296,8 @@ export const scheduleData = [
     week: 11, 
     date: "November 30",
     topic: "Agentic Workflows", 
+    videoLink: "http://www.youtube.com",
+    slidesLink: "https://docs.google.com/presentation/d/1L5QHFg79vEvSm0DvIwTXfU1xkGmKcPNR2bKnu7qBIsY",
     description: "We discuss the most cutting edge approaches to leveraging LLMs in practice: agentic workflows. We will discuss how to build agents with LLMs and program-aided prompting to create intelligent agents that can perform complex tasks.",
     lecturingTopics: [
       "Intelligent Agents with Program-Aided LLMs",
