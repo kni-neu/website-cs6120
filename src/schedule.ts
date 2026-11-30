@@ -324,6 +324,10 @@ export const scheduleData = [
         title: "Agentic Tool and the ReACT Framework",
         link: "https://colab.research.google.com/drive/1ke2JtAR7gMH6UrRPL-ypO-nYEyKl8Eyi"
       }
+      {
+        title: "A Chatspace for Humans and Agents",
+        link: "https://colab.research.google.com/drive/1PLgySrTog2R7TFC2v8NHj9kaFsnE4Cgr"
+      }
     ],
   },
   { 
