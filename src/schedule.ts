@@ -317,7 +317,7 @@ export const scheduleData = [
     ],
     labs: [
       {
-        title: "Reward Learning with GRPO (Detoxification) - Optional",
+        title: "Reward Learning (GRPO-Detoxification) - Optional",
         link: "https://colab.research.google.com/drive/15AibeUrZ_p5vd6beYriVOl_-iqCBGuwv"
       },
       {
