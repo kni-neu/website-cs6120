@@ -22,8 +22,8 @@ You may store your data in any backend (e.g., relational databases like SQL stru
 Commit all your code to your repository, and submit via Gradescope – one submission per team – along with the following artifacts.
 
 * Project Writeup (PDF Format)
-    * Click on [project_template.tex](https://course.ccs.neu.edu/cs6120f26/tex/) to edit your project
-    * Review the Heilmeier Catechism
+    * Click on [project_template.tex](https://course.ccs.neu.edu/cs6120f26/tex/) to edit your project. In that link, you will also find an includes folder.
+    * Review the [Heilmeier Catechism](https://www.darpa.mil/about/heilmeier-catechism)
 * Slides Linked to Master Deck
     * Link your slide deck to the master presentation slide deck on slide 2
     * Your elevator pitch for your work should be at most three minutes. We will be strict on timelines.
