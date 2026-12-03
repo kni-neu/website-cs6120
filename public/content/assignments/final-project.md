@@ -22,7 +22,7 @@ You may store your data in any backend (e.g., relational databases like SQL stru
 Commit all your code to your repository, and submit via Gradescope – one submission per team – along with the following artifacts.
 
 * Project Writeup (PDF Format)
-    * Click on project_template.tex to edit your project
+    * Click on [project_template.tex](https://course.ccs.neu.edu/cs6120f26/tex/) to edit your project
     * Review the Heilmeier Catechism
 * Slides Linked to Master Deck
     * Link your slide deck to the master presentation slide deck on slide 2
@@ -37,7 +37,7 @@ Commit all your code to your repository, and submit via Gradescope – one submi
 There are two components your project: its presentation and your technical delivery. This delivery will come in the form of a real-time demonstration of your engineering. In order to receive credit, your must have a real-time inference component. The delineation between the two contributions will be graded on the following.
 
 ### 40% : Documentation : Written and oral delivery of project rationale and justification of approach
-* Project Writeup - PDF template (30%)
+* Project Writeup - [PDF template](https://course.ccs.neu.edu/cs6120f26/pdfs/project-description.pdf) (30%)
     * Motivation and Impact: A future iteration of this project can make a difference
     * Background and Related Work: Project is well-researched within and beyond course scope
     * Modeling Methodology: Robustness to pitfalls like class imbalance and overfitting
