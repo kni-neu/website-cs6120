@@ -15,4 +15,4 @@ Your proposal should cover the following points:
 * **Platform:** Submit via Canvas/Gradescope as per instructions on the main assignments page.
 
 ---
-*CS 6120 / Spring 2026 / Northeastern University*
+*CS 6120 / Fall 2026 / Northeastern University*

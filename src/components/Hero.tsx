@@ -71,7 +71,7 @@ export function Hero() {
             <div className="flex justify-between items-start mb-12">
               <span className="font-mono text-4xl font-black">{courseData.code}</span>
               <div className="text-right">
-                <span className="text-xs font-bold block">SPRING</span>
+                <span className="text-xs font-bold block">FALL</span>
                 <span className="text-2xl font-black">2026</span>
               </div>
             </div>

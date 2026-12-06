@@ -16,4 +16,4 @@ You can use Jupyter and Google Colab magick commands (calling Bash from inside o
 
 
 ---
-*CS 6120 / Spring 2026 / Northeastern University*
+*CS 6120 / Fall 2026 / Northeastern University*

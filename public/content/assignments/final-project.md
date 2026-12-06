@@ -54,4 +54,4 @@ There are two components your project: its presentation and your technical deliv
 
 
 ---
-*CS 6120 / Spring 2026 / Northeastern University*
+*CS 6120 / Fall 2026 / Northeastern University*

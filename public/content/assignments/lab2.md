@@ -9,4 +9,4 @@ This lab focuses on advanced text processing using Regular Expressions and moder
 3. **Normalization:** Implement custom normalization pipelines.
 
 ---
-*CS 6120 / Spring 2026 / Northeastern University*
+*CS 6120 / Fall 2026 / Northeastern University*

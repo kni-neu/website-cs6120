@@ -30,4 +30,4 @@ Follow the notebook `lab1_preprocessing.ipynb` to practice:
 - Stemming vs. Lemmatization
 
 ---
-*CS 6120 / Spring 2026 / Northeastern University*
+*CS 6120 / Fall 2026 / Northeastern University*

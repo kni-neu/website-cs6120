@@ -34,4 +34,4 @@ Submit via [Gradescope](https://www.gradescope.com) before 11:59pm PT, Monday, O
 * All code with included functions in a file called `assignment2.py`
 
 ---
-*CS 6120 / Spring 2026 / Northeastern University*
+*CS 6120 / Fall 2026 / Northeastern University*
