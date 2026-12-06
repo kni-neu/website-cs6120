@@ -1,3 +1,7 @@
+### December 5
+**Final Project Submission**
+Please fill out [this slide deck](https://docs.google.com/presentation/d/1iohRvA9nXzLkggpyO546V1x_0K4W1nuDhS0DKqcPK0s) as soon as possible with the appropriate information. You may upload via Gradescope, but the slide deck should have all the relevant information and we will review the links from the slide deck. Each team will have one minute to present. 
+
 ### November 3
 **Homework 5 Due Date**
 Due to its difficulty and by consensus, I've pushed assignment 5's due date back a week to November 9. All subsequent homeworks are now due a week later. The website is up to date with the right dates. If you have finished and turned assignment 5 into [Gradescope](http://www.gradescope.com), you will receive extra credit: 1 point for each day that turned it in early.
