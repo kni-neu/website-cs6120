@@ -9,16 +9,6 @@ export const scheduleData = [
     date: "January 25",
     topic: "Introduction to NLP and ML Review",
     slidesLink: "https://docs.google.com/presentation/d/1hv5sHzB6u73KI4pocn-PWdTUYgCKWtI3FT5hRlDk1M4/",
-    referenceSlides: [
-      {
-        title: "ref: course intro",
-        link: "https://docs.google.com/presentation/d/1vHfOX8SWFTc0lsZQCBxd29XqQBlQ48GAcUtwcrjLIMc",
-      },
-      {
-        title: "ref: ML foundations",
-        link: "https://docs.google.com/presentation/d/12XMsenosJHJoC5VZOQrbmXq0pG7Ove0y/edit?slide=id.p1#slide=id.p1",
-      },
-    ],
     description: "Language is the most efficient and compact way to transfer knowledge, where the window to AGI is through NLP. This lecture introduces the history of how we got to LLMs, course logistics, and standard NLP applications, alongside a foundational review of machine learning, scalable software engineering, and cloud/HPC compute workflows.",
     lecturingTopics: [
       "History of NLP: From Rules to Transformers",
@@ -53,12 +43,6 @@ export const scheduleData = [
     date: "February 1",
     topic: "Language Classification",
     slidesLink: "https://docs.google.com/presentation/d/1-Bzqkk1iuivIO4sHUYm_oXOuc1Juoy_K5Rnkf6Did68",
-    referenceSlides: [
-      {
-        title: "ref: Fall 2026 slides",
-        link: "https://docs.google.com/presentation/d/13olQ4iYGLOgAbYSP-l1uxeypHMTfdKFL",
-      },
-    ],
     description: "Building upon our review of machine learning, we discuss strategies in feature extraction and generation. Particularly as creating a vocabulary can explode required memory space, our featurization includes NLP-specific techniques (e.g., tokenization, lemmatization, etc.). This week also marks the first week of required reading of seminal papers and recent breakthroughs.",
     lecturingTopics: [
       "Building Vocabulary with Stopwords and Stemming",
