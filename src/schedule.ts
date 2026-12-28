@@ -56,7 +56,7 @@ export const scheduleData = [
     reading: "Jurafsky & Martin Ch. 4",
     readingLink: "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
     lab: "Laboratory - Naïve Bayes",
-    labLink: "https://colab.research.google.com/drive/14wNBIyAOMTyh5Hnuv8tOBXdyV39H0QYW",
+    labLink: "https://colab.research.google.com/drive/1U6W0FAV1iBCb1Qvf2oK5CT_c6drkGPPo",
     homework: "Assignment 2: Text Classification",
     homeworkLink: "/assignments/hw2",
   },
@@ -85,7 +85,7 @@ export const scheduleData = [
     labs: [
       {
         title: "Autocorrect",
-        link: "https://colab.research.google.com/drive/1M8i7DuIuUMKDHO3Kuu98ZE3xv60zupAV"
+        link: "https://colab.research.google.com/drive/1-5XQIq_mUEBfoB80T_XG6XjfNzEUJBvk"
       },
       {
         title: "GPU Lab - Training"
@@ -126,15 +126,15 @@ export const scheduleData = [
     labs: [
       {
         title: "N-Grams Data Processing",
-        link: "https://colab.research.google.com/drive/16jeUZhERNq4DaVU0g9m7S0Zd4HRQMfO6"
+        link: "https://colab.research.google.com/drive/1nkPz_18SdRtd6-fg0bbMRLxZX3cpbBPE"
       },
       {
         title: "N-Grams OOV Words",
-        link: "https://colab.research.google.com/drive/1bSeH7jy3F8sgdPTDlYu8gdJW1IvuvucX"
+        link: "https://colab.research.google.com/drive/1weCuQF4h66iBAsqNMVXynSXgo6kg8oiL"
       },
       {
         title: "Building N-Gram Models",
-        link: "https://colab.research.google.com/drive/1Ul6HAglGBoc53yAIfui-pgeTso7wMB26"
+        link: "https://colab.research.google.com/drive/1zbnUhylOp6psg5nZTU-ZS9NBKLVMR0jy"
       }
     ],
     homework: "Assignment 4: Autocomplete",
@@ -175,7 +175,7 @@ export const scheduleData = [
     labs: [
       {
         title: "CBOW Word Embeddings",
-        link: "https://colab.research.google.com/drive/1lknBFuNeVr7-AvQx4vKvCQfVkL_za65Z"
+        link: "https://colab.research.google.com/drive/1_rq7b3VFTwsg_hHV633N6AFvE2dWDPj8"
       },
       {
         title: "Word2Vec in C (Optional)",
@@ -209,16 +209,16 @@ export const scheduleData = [
     ],
     labs: [
       {
-        title: "Attention Mechanism",
-        link: "https://colab.research.google.com/drive/10SDgUL4px6M_R7-4c1EDHEx0neck2ZOq"
+        title: "Dot Products and Attention Masking",
+        link: "https://colab.research.google.com/drive/1PK8oHW9FXVleji2PRgMaLWs_C_ee4gyP"
       },
       {
-        title: "Self-Supervised Masking",
-        link: "https://colab.research.google.com/drive/1j8tjxiN0G9ehF4VfihVqd2-m3QafDh1I"
+        title: "Masking and Multi-Head Attention",
+        link: "https://colab.research.google.com/drive/1qkZYraT71nV0YyMp9PBHJ6wbi0HSB4QO"
       },
       {
-        title: "Positional Encoding",
-        link: "https://colab.research.google.com/drive/1L3WUB6fMTO4WEKnqPmdsqtMeiCkX2VCv"
+        title: "Positional Encoding in Transformers",
+        link: "https://colab.research.google.com/drive/1ZaOYvuyz-duhVQIVicCBLuav9EvpekQ-"
       }
     ],
     homework: "Assignment 6: Transformers",
@@ -257,8 +257,8 @@ export const scheduleData = [
         link: "pdfs/lab-7.2-hpc.pdf"
       },
       {
-        title: "SFT (Optional)",
-        link: "https://colab.research.google.com/drive/1u8DDFEiCC2yJgQIfbCOY4_aN06MJeUfv"
+        title: "SFT with LoRA and Reward Learning (Optional)",
+        link: "https://colab.research.google.com/drive/19Hguje7qoc6C9ZQFVMpU61dRFuAK9wRU"
       }
     ],
     homework: "Project Proposal",
@@ -286,8 +286,8 @@ export const scheduleData = [
         link: "https://arxiv.org/abs/2502.09992"
       }
     ],
-    lab: "Detoxifying RLHF (Optional)",
-    labLink: "https://colab.research.google.com/drive/1ogy2_MEcMEFrJGiS7XwtEElwnV7bY_p5",
+    lab: "Chain of Thought Reasoning",
+    labLink: "https://colab.research.google.com/drive/1rkP-82bx0mnSlCiW8smO05A1SpHYABTF",
   },
   {
     week: 13,
@@ -312,10 +312,16 @@ export const scheduleData = [
     ],
     labs: [
       {
-        title: "Tooling for Agents (Optional)"
+        title: "Reward Learning (GRPO-Detoxification) - Optional",
+        link: "https://colab.research.google.com/drive/19Hguje7qoc6C9ZQFVMpU61dRFuAK9wRU"
       },
       {
-        title: "OpenClaw (Optional)"
+        title: "Agentic Tool and the ReACT Framework",
+        link: "https://colab.research.google.com/drive/1OnudyoPAMo6q0V4rGlRDXd2V15EdZzLb"
+      },
+      {
+        title: "A Chatspace for Humans and Agents",
+        link: "https://colab.research.google.com/drive/1ORzCdoWXc5le_xPEyJmmcDN_QuLxe2Tx"
       }
     ],
   },
