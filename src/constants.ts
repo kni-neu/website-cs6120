@@ -7,9 +7,9 @@ export const courseData = {
   university: "Northeastern University",
   college: "Khoury College of Computer Sciences",
   campus: "San Jose, CA",
-  crn: "39412",
+  crn: "41663",
   time: "Mon 4:00-7:20pm",
-  location: "San Jose Room 912/913",
+  location: "San Jose Room 902",
   instructor: {
     name: "Karl Ni",
     slug: "karl-ni",
@@ -55,27 +55,27 @@ export const courseData = {
   ],
   announcements: [
     {
-      date: "2026-04-18",
-      title: "Welcome to class!",
-      content: "Natural Language Processing. Looking forward to the semester!"
+      date: "2027-01-18",
+      title: "Welcome to Spring 2027!",
+      content: "Natural Language Processing — Spring 2027. Looking forward to the semester!"
     }
   ],
-  readingGroupSheet: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRUm-_bbk-UPXGobK-eGsSuEN0CcTUBCJ6HSg_T6av24sMT2Wbz7Tl8U9Jr1cyNkP2IWeg8xoLeNCQP/pubhtml?widget=true&amp;headers=false",
-  readingGroupSheetDirect: "https://docs.google.com/spreadsheets/d/16UzbPkleajr5yHGeqTyXksXyUPIyQEum2jZKbhIM2U4",
+  readingGroupSheet: "https://docs.google.com/spreadsheets/d/13oCJbupV-w0JiQEa3pe2v1f6FgITj5iaw3Musck0c80/preview",
+  readingGroupSheetDirect: "https://docs.google.com/spreadsheets/d/13oCJbupV-w0JiQEa3pe2v1f6FgITj5iaw3Musck0c80",
   schedule: scheduleData,
   projects: [
     {
       title: "Project Proposal",
       description: "Submit a 2-page proposal outlining your chosen NLP application, dataset, and proposed architecture.",
       link: "/assignments/project-proposal",
-      deadline: "Week 9",
+      deadline: "Week 11",
       status: "Upcoming"
     },
     {
       title: "Final Project: Creative NLP Application",
       description: "Build and serve a functional NLP application using modern techniques (LLMs, RAG, Agents).",
       link: "/assignments/final-project",
-      deadline: "Week 12",
+      deadline: "Week 14",
       status: "Upcoming"
     }
   ]
@@ -97,6 +97,9 @@ const gradedWeeks = scheduleData.filter(
   (w: any) => w.homework && w.homeworkLink
 ) as any[];
 
+const firstLectureDate =
+  (scheduleData.find((w: any) => w.homework) as any)?.date ?? scheduleData[0].date;
+
 export const assignmentMeta: Record<string, AssignmentMeta> = Object.fromEntries(
   gradedWeeks.map((w: any, i: number) => {
     const id: string = w.homeworkLink.split("/").pop();
@@ -109,7 +112,7 @@ export const assignmentMeta: Record<string, AssignmentMeta> = Object.fromEntries
         "project-proposal": "pdfs/project-proposal.pdf",
         "final-project": "pdfs/project-description.pdf",
       };
-      return [id, { released: scheduleData[0].date, due: w.date, pdf: projectPdf[id] }];
+      return [id, { released: firstLectureDate, due: w.date, pdf: projectPdf[id] }];
     }
 
     // Regular homework: released on its own week, due when the next graded item
@@ -119,7 +122,7 @@ export const assignmentMeta: Record<string, AssignmentMeta> = Object.fromEntries
       {
         released: w.date,
         due: w.homeworkDue ?? gradedWeeks[i + 1]?.date ?? null,
-        pdf: /^hw\d+$/.test(id) ? `pdfs/assignment-${id.slice(2)}.pdf` : undefined,
+        pdf: w.homeworkPdf ?? (/^hw\d+$/.test(id) ? `pdfs/assignment-${id.slice(2)}.pdf` : undefined),
       },
     ];
   })

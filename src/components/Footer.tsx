@@ -66,7 +66,7 @@ export function Footer() {
       </div>
       
       <div className="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-gray-50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold uppercase tracking-widest text-gray-400">
-        <div>© 2026 Northeastern University</div>
+        <div>© 2027 Northeastern University</div>
         <div className="flex gap-8">
            <span className="hover:text-brand-red cursor-pointer">Privacy Policy</span>
            <span className="hover:text-brand-red cursor-pointer">Accessibility</span>

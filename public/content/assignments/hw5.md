@@ -20,8 +20,8 @@ Review the homework in this [pdf file](pdfs/assignment-5.pdf). Remember that rea
 Your code template is available [here](/python/assignment5.py). We will be using 
 data from [ArXiv](http://arxiv.org) today, containing the titles of over 3M academic and 
 scientific papers. Per usual, you can find the datasets via the 
-[course data site](/cs6120f26/data/), where the dataset you can download is in the arxiv 
-folder, titled [arxiv_titles.txt](/cs6120f26/data/arxiv/arxiv_titles.txt). The data is 
+[course data site](/cs6120sp27/data/), where the dataset you can download is in the arxiv 
+folder, titled [arxiv_titles.txt](/cs6120sp27/data/arxiv/arxiv_titles.txt). The data is 
 formatted where each line is the title of a paper:
 
 ```
@@ -41,7 +41,7 @@ data.
 
 * Prepare your `*.py` and PDF file with the requested functions, artifacts, and ensure that 
 both are well-commented. Submission via 
-[Gradescope](https://www.gradescope.com/courses/1042888) is before 11:59pm, Monday, November 9.
+[Gradescope](https://www.gradescope.com) is before 11:59pm, Monday, March 22.
 
 * For all three approaches, include in your writeup the nearest words for the following 
 strings: "neural", "dark", "recurrent", "learning", "monaural", "recognition", "disparity", 

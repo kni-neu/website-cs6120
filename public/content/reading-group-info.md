@@ -26,7 +26,7 @@ You have a limited time to present your case, and it's OK (preferable) not to us
 
 Prepare the notes into a latex document (including figures, if appropriate) using this <a href="https://www.overleaf.com/read/xkqhrtxwrfvc#329270">latex template</a>.&nbsp; Overleaf provides formatting, editing, and library tips. Information about LaTeX itself can be found <a href="https://www.latex-project.org/">here</a> and <a href="https://en.wikibooks.org/wiki/LaTeX">here</a>.&nbsp;
 
-Once you have completed your summaries and notes, please add to the [spreadsheet](https://docs.google.com/spreadsheets/d/1AQRd_UqSUld7hWJsCsN2NeDXmUWClZPAK9ZeroC4mw4). Request permissions with your **Northeastern University** account. Attribution: templates and instructions are taken from [here](https://www.cs.princeton.edu/courses/archive/spring19/cos511/scribeinfo.html).
+Once you have completed your summaries and notes, please add to the [spreadsheet](https://docs.google.com/spreadsheets/d/13oCJbupV-w0JiQEa3pe2v1f6FgITj5iaw3Musck0c80). Request permissions with your **Northeastern University** account. Attribution: templates and instructions are taken from [here](https://www.cs.princeton.edu/courses/archive/spring19/cos511/scribeinfo.html).
 
 <br>
 <br>

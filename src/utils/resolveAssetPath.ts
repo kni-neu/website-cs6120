@@ -14,7 +14,7 @@ export function resolveAssetPath(path: string): string {
   // Ensure we don't have a leading slash for double-slashing issues
   const cleanPath = path.startsWith("/") ? path.substring(1) : path;
   
-  // Resolve relative paths using dynamic basename for subdirectories (e.g. /cs6120f26)
+  // Resolve relative paths using dynamic basename for subdirectories (e.g. /cs6120sp27)
   const basename = getDynamicBasename();
   
   // Construct absolute path from root

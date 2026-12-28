@@ -68,6 +68,11 @@ export default function SchedulePage() {
                             (slides)
                           </a>
                         )}
+                        {week.referenceSlides && week.referenceSlides.map((refSlide: { title: string; link: string }, rIdx: number) => (
+                          <a key={rIdx} href={refSlide.link} target="_blank" rel="noreferrer" className="text-gray-500 ml-2 hover:text-brand-red hover:underline transition-all">
+                            ({refSlide.title})
+                          </a>
+                        ))}
                         {week.recitationLink && (
                           <a href={week.recitationLink.startsWith('http') ? week.recitationLink : resolveAssetPath(week.recitationLink)} target="_blank" rel="noreferrer" className="text-brand-red ml-2 hover:underline transition-all">
                             (recitation)

@@ -9,21 +9,21 @@ Build a small spelling-correction system, study how words differ, and finish by 
 3. **Minimum edit distance:** Use dynamic programming to compute the distance between two strings and return the full distance matrix. Insertion, deletion, and replacement costs are configurable.
 4. **BPE tokenization:** Learn frequent adjacent-symbol merges from a space-separated corpus. Each word is handled independently with an end-of-word marker; return both the learned merges and final token frequencies.
 
-See the [homework handout](pdfs/assignment-3.pdf) for the complete instructions. Background reading is available in the [syllabus](/cs6120f26/syllabus).
+See the [homework handout](pdfs/assignment-3.pdf) for the complete instructions. Background reading is available in the [syllabus](#/#syllabus).
 
 <center>
 <img 
-  src="https://course.ccs.neu.edu/cs6120f26/images/misspelled.png"
+  src="https://course.ccs.neu.edu/cs6120sp27/images/misspelled.png"
   width="500" height="auto">
 </center>
 <br>
 
 ## Data and starter code
 
-Use the [Python starter file](/python/assignment3.py) and the [Shakespeare corpus and utilities](/cs6120f26/data/shakespeare/). Develop in Python; you may work in any environment, but submit a `.py` file.
+Use the [Python starter file](/python/assignment3.py) and the [Shakespeare corpus and utilities](/cs6120sp27/data/shakespeare/). Develop in Python; you may work in any environment, but submit a `.py` file.
 
 ## Submission
 
-Submit `assignment3.py` through [Gradescope](https://www.gradescope) by 11:59pm on Monday, October 19.
+Submit `assignment3.py` through [Gradescope](https://www.gradescope.com) by 11:59pm on Monday, February 22.
 
 <!-- * Document templates can be either [Overleaf TeX File](https://www.overleaf.com/read/gbwryydmdjhv) or [DOCX File](https://docs.google.com/document/d/1Q8fpJo-gF_L0_TwUdw5E7x7faOAStK4n). When you've compiled/finished writing, **download the PDF** from Overleaf/Google and upload it to the submission link.  -->

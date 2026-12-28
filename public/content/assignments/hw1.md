@@ -2,10 +2,10 @@
 
 Please review the homework in [this pdf file](pdfs/assignment-1.pdf). Remember that reading resources can be found in the syllabus. 
 
-You will need [the data](https://course.ccs.neu.edu/cs6120f26/data/shakespeare/), which we'll be using throughout the semester. The Bash command is
+You will need [the data](https://course.ccs.neu.edu/cs6120sp27/data/shakespeare/), which we'll be using throughout the semester. The Bash command is
 
 ```
-wget --no-check-certificate https://course.ccs.neu.edu/cs6120f26/data/shakespeare/shakespeare-edit.txt
+wget --no-check-certificate https://course.ccs.neu.edu/cs6120sp27/data/shakespeare/shakespeare-edit.txt
 ```
 
 You can use Jupyter and Google Colab magick commands (calling Bash from inside of a notebook) with the `!` indicator. For example, `!wget <options> <file>` will suffice. If you are more comfortable with notebooks, there are several options:
@@ -16,4 +16,4 @@ You can use Jupyter and Google Colab magick commands (calling Bash from inside o
 
 
 ---
-*CS 6120 / Fall 2026 / Northeastern University*
+*CS 6120 / Spring 2027 / Northeastern University*

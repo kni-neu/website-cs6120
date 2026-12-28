@@ -1,16 +1,17 @@
 | Week | Date | Topic | Due |
 | :--- | :--- | :--- | :--- |
-| 01 | Sep 14 | Introduction & Applications | — |
-| 02 | Sep 21 | ML Foundations & Software Eng. | [HW1](#/assignments/hw1) |
-| 03 | Sep 28 | Language Classification | — |
-| 04 | Oct 05 | Text Processing Algorithms | [HW2](#/assignments/hw2) |
-| -- | Oct 12 | **Holiday: Indigenous People's Day** | — |
-| 05 | Oct 19 | Intro to Language Modeling | [HW3](#/assignments/hw3) |
-| 06 | Oct 26 | Word Modeling & Self-Supervision | [HW4](#/assignments/hw4) |
-| 07 | Nov 02 | Sequential Modeling (RNNs) | — |
-| 08 | Nov 09 | Attention & Transformers | [HW5](#/assignments/hw5) |
-| 09 | Nov 16 | Intro to LLMs (Pre-training) | [HW6](#/assignments/hw6) & [Proposal](#/assignments/project-proposal) |
-| 10 | Nov 23 | Leveraging LLMs: RAG & RLHF | [HW7](#/assignments/hw7) |
-| 11 | Nov 30 | Agentic Workflows | — |
-| 12 | Dec 07 | Demos & Poster Session | [Final Report](#/assignments/final-project) |
-| -- | Dec 14 | **Final Exam** | — |
+| 01 | Jan 18 | **Holiday: Martin Luther King, Jr. Day** | — |
+| 02 | Jan 25 | Introduction to NLP and ML Review | — |
+| 03 | Feb 01 | Language Classification | [HW1](#/assignments/hw1) |
+| 04 | Feb 08 | Low Latency Text Processing | [HW2](#/assignments/hw2) |
+| 05 | Feb 15 | **Holiday: Presidents' Day** | — |
+| 06 | Feb 22 | Intro to Language Modeling | [HW3](#/assignments/hw3) |
+| 07 | Mar 01 | **Midterm Exam** | — |
+| 08 | Mar 08 | **Holiday: Spring Break** | — |
+| 09 | Mar 15 | Word Modeling | [HW4](#/assignments/hw4) |
+| 10 | Mar 22 | Transformer Modeling | [HW5](#/assignments/hw5) |
+| 11 | Mar 29 | LLM Introduction | [HW6](#/assignments/hw6) & [Proposal](#/assignments/project-proposal) |
+| 12 | Apr 05 | LLM Systems | — |
+| 13 | Apr 12 | Agents and Applications | — |
+| 14 | Apr 19 | Project Presentations | [Final Report](#/assignments/final-project) |
+| 15 | Apr 26 | **Final Examination** | — |

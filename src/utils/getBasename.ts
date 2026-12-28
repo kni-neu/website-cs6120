@@ -19,7 +19,7 @@ export function getDynamicBasename() {
   }
 
   // Extract the directory part of the pathname
-  // For /cs6120f26/index.html -> /cs6120f26
+  // For /cs6120sp27/index.html -> /cs6120sp27
   // For /~user/course/ -> /~user/course
   let base = pathname;
   

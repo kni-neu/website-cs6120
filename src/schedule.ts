@@ -1,51 +1,65 @@
 export const scheduleData = [
-  { 
-    week: 1, 
-    date: "September 14",
-    topic: "Introduction and Applications", 
-    videoLink: "https://northeastern-my.sharepoint.com/:v:/g/personal/k_ni_northeastern_edu/IQAspnp0UJGlQLYhDRti3ky_AZTCNohwQXwoTafyYqVrMUc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tZdbe0",
-    slidesLink: "https://docs.google.com/presentation/d/1i-LzFauPDsS27Tz3lkS4xU_EihfJ7ifU5rN5umSEJb4",
-    description: "Language is the most efficient and compact way to transfer knowledge is through words, where the window to AGI is through NLP. This lecture is an introduction that takes us through history of how we got to LLMs. We'll also review some applications of NLP, current industry standards, and some of the most impactful approaches and where they are being implemented. Finally, we'll preview what we'll be learning, the logistics of how we'll be doing so, and the expectations for your participation in this class.",
+  {
+    week: 1,
+    date: "January 18",
+    topic: "Martin Luther King, Jr. Day (Holiday)",
+  },
+  {
+    week: 2,
+    date: "January 25",
+    topic: "Introduction to NLP and ML Review",
+    slidesLink: "https://docs.google.com/presentation/d/1hv5sHzB6u73KI4pocn-PWdTUYgCKWtI3FT5hRlDk1M4/",
+    referenceSlides: [
+      {
+        title: "ref: course intro",
+        link: "https://docs.google.com/presentation/d/1vHfOX8SWFTc0lsZQCBxd29XqQBlQ48GAcUtwcrjLIMc",
+      },
+      {
+        title: "ref: ML foundations",
+        link: "https://docs.google.com/presentation/d/12XMsenosJHJoC5VZOQrbmXq0pG7Ove0y/edit?slide=id.p1#slide=id.p1",
+      },
+    ],
+    description: "Language is the most efficient and compact way to transfer knowledge, where the window to AGI is through NLP. This lecture introduces the history of how we got to LLMs, course logistics, and standard NLP applications, alongside a foundational review of machine learning, scalable software engineering, and cloud/HPC compute workflows.",
     lecturingTopics: [
       "History of NLP: From Rules to Transformers",
-      "Course Logistics & Expectations",
-      "Standard NLP Applications",
-      "Current Industry Standards"
+      "Course Logistics, Expectations & Standard Applications",
+      "Foundations of Machine Learning",
+      "Software Engineering & Cloud/HPC Compute Operations"
     ],
     application: "Machine Translation, Summarization, and Chatbots",
-    reading: "Jurafsky & Martin Ch. 1",
-    lab: "Laboratory - Getting Started on Google Cloud with Your Credits",
-    labLink: "pdfs/lab-1.pdf",
+    reading: "Jurafsky & Martin Ch. 1; Linear Algebra and Gradients",
+    readingLink: "https://web.stanford.edu/class/cs224n/readings/gradient-notes.pdf",
+    labs: [
+      {
+        title: "Intro to GCP",
+        link: "pdfs/lab-1.pdf"
+      },
+      {
+        title: "Intro to NEU HPC"
+      },
+      {
+        title: "Docker Containerization",
+        link: "pdfs/lab-2.pdf"
+      },
+      {
+        title: "Apptainer Containerization"
+      }
+    ],
     homework: "Assignment 1: A First Look at Processing Language",
     homeworkLink: "/assignments/hw1",
   },
-  { 
-    week: 2, 
-    date: "September 21",
-    topic: "ML Foundations and Software Engineering", 
-    videoLink: "https://northeastern-my.sharepoint.com/:v:/g/personal/k_ni_northeastern_edu/IQBd5p1FTV4rQrSyUiv_frBcAT4w6-RTxONQlGt8rs7-Xzg?e=A4C3XV",
-    slidesLink: "https://docs.google.com/presentation/d/1kUf6y4QVHlbOjudBw7Rzu9eSQsD9fZa4ASNCwAagNss",
-    recitationLink: "pdfs/tas/vineeth-la-recitation.pdf",
-    description: "As NLP is a specific branch of machine learning, we will review some foundational knowledge that we'll utilize through the course of this class. We'll look at both machine learning and software engineering best practices that will help you build and scale NLP systems later in the course. Because most NLP algorithms today rely heavily on computing resources, we'll dive into distributed compution approaches and cloud-based operations.",
-    lecturingTopics: [
-      "Foundations of Machine Learning",
-      "Software Engineering Practices for Scalable ML",
-      "Distributed Computation & Cloud Operations"
+  {
+    week: 3,
+    date: "February 1",
+    topic: "Language Classification",
+    slidesLink: "https://docs.google.com/presentation/d/1-Bzqkk1iuivIO4sHUYm_oXOuc1Juoy_K5Rnkf6Did68",
+    referenceSlides: [
+      {
+        title: "ref: Fall 2026 slides",
+        link: "https://docs.google.com/presentation/d/13olQ4iYGLOgAbYSP-l1uxeypHMTfdKFL",
+      },
     ],
-    reading: "Linear Algebra and Gradients (Gradient Notes)",
-    readingLink: "https://web.stanford.edu/class/cs224n/readings/gradient-notes.pdf",
-    lab: "Laboratory - Containerization in the Cloud",
-    labLink: "pdfs/lab-2.pdf",
-    homework: "Assignment 2: Text Classification",
-    homeworkLink: "/assignments/hw2",
-  },
-  { 
-    week: 3, 
-    date: "September 28",
-    topic: "Language Classification", 
-    videoLink: "https://northeastern-my.sharepoint.com/:v:/g/personal/k_ni_northeastern_edu/IQAwTLbqbe9TRJRDT3QtmjsDAcRT41ednuxfzlbtrwmnIZw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=AMg6Lo",
-    slidesLink: "https://docs.google.com/presentation/d/1ir1jpYYVWjfc-xu_ZrhUAJJ29Z_R8tyGaacM1Wnijq8",
-    description: "Building upon our review of machine learning, we discuss strategies in feature extraction and generation. Particularly as creating a vocabulary can explode required memory space, our featurization includes NLP-specific techniques (e.g., tokenization, lemmatization, etc.). This week also marks the first week of required reading of seminal papers that have revolutionized not only language processing but also machine learning and artificial intelligence writ large.",
+    description: "Building upon our review of machine learning, we discuss strategies in feature extraction and generation. Particularly as creating a vocabulary can explode required memory space, our featurization includes NLP-specific techniques (e.g., tokenization, lemmatization, etc.). This week also marks the first week of required reading of seminal papers and recent breakthroughs.",
     lecturingTopics: [
       "Building Vocabulary with Stopwords and Stemming",
       "Preprocessing - Tokenization and Lemmatization",
@@ -58,15 +72,16 @@ export const scheduleData = [
     reading: "Jurafsky & Martin Ch. 4",
     readingLink: "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
     lab: "Laboratory - Naïve Bayes",
-    labLink: "https://colab.research.google.com/drive/14wNBIyAOMTyh5Hnuv8tOBXdyV39H0QYW#",
+    labLink: "https://colab.research.google.com/drive/14wNBIyAOMTyh5Hnuv8tOBXdyV39H0QYW",
+    homework: "Assignment 2: Text Classification",
+    homeworkLink: "/assignments/hw2",
   },
-  { 
-    week: 4, 
-    date: "October 5",
-    topic: "Text Processing Algorithms", 
-    videoLink: "https://northeastern-my.sharepoint.com/:v:/g/personal/k_ni_northeastern_edu/IQCTM1EFJem5RoBxZFyyEv8SAa25eoHjzTC4xrf-IwEEVzM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tQvMxx",
-    slidesLink: "https://docs.google.com/presentation/d/1OqnTDJrOS35qFaqzRadq7yf-OxYxzI5x8JLh1PyZ9yE",
-    description: "One of the most widely used algorithms in practice today are autocorrecting algorithms that typically have on-device requirements. In this lecture, we'll review elements of dynamic programming, particularly with respect to the minimum edit distance algorithm, and how we can apply these concepts to the autocorrect and subsequently the autocomplete problem.",
+  {
+    week: 4,
+    date: "February 8",
+    topic: "Low Latency Text Processing",
+    slidesLink: "https://docs.google.com/presentation/d/1NaaiOkdFXizWyrBv9lYZHUMPb3waDygW",
+    description: "One of the most widely used algorithms in practice today are autocorrecting algorithms that typically have on-device, low-latency requirements. In this lecture, we'll review elements of dynamic programming, particularly with respect to the minimum edit distance algorithm, and how we can apply these concepts to the autocorrect and autocomplete problems.",
     lecturingTopics: [
       "Representations of Language",
       "Comparisons / Differences in Language",
@@ -79,44 +94,58 @@ export const scheduleData = [
         link: "https://arxiv.org/abs/2503.23278"
       },
       {
-        title: "Interoperability Protocols: MCP, ACP, A2A, and ANP",
-        link: "https://arxiv.org/abs/2505.02279"
+        title: "Speculative Decoding",
+        link: "https://arxiv.org/abs/2302.01318"
       }
     ],
-    lab: "Laboratory - Autocorrect Vocabulary Candidates",
-    labLink: "https://colab.research.google.com/drive/1M8i7DuIuUMKDHO3Kuu98ZE3xv60zupAV",
+    labs: [
+      {
+        title: "Autocorrect",
+        link: "https://colab.research.google.com/drive/1M8i7DuIuUMKDHO3Kuu98ZE3xv60zupAV"
+      },
+      {
+        title: "GPU Lab - Training"
+      }
+    ],
     homework: "Assignment 3: Autocorrect",
     homeworkLink: "/assignments/hw3",
   },
-  { 
-    week: 5, 
-    date: "October 12",
-    topic: "Indigenous People's Day", 
+  {
+    week: 5,
+    date: "February 15",
+    topic: "Presidents' Day (Holiday)",
   },
-  { 
-    week: 5, 
-    date: "October 19",
-    topic: "Introduction to Language Modeling", 
-    videoLink: "https://tinyurl.com/38sjxea7",
-    slidesLink: "https://docs.google.com/presentation/d/1WNInh81pclGLdtQJrZHQWIOPj6QO9Vo8b7NfcoQBi6s",
+  {
+    week: 6,
+    date: "February 22",
+    topic: "Intro to Language Modeling",
+    slidesLink: "https://docs.google.com/presentation/d/1Bil62cMryeAIHDX9CcWZqbakle6Or3b3/edit?usp=drive_web&ouid=117230435864186314036",
     description: "Today we'll begin our journey to understanding LLMs by observing its origins. Dropping the 'Large' from the now-ubiquitous term 'Large Language Models', we take a look at the foundational principles that extract the relationships defining what it means to model language and how we might generate text.",
     lecturingTopics: [
-      "N-Gram Models, Smoothing, and evaluation",
-      "Abstractive vs extractive approaches",
+      "N-Gram Models, Smoothing, and Evaluation",
+      "Abstractive vs Extractive Approaches",
       "Out of Vocabulary (OOV) Handling"
     ],
     application: "Autocompleting words and sentences",
-    readingGroup: "Agent Skills for Large Language Models",
-    readingGroupLink: "https://arxiv.org/abs/2602.12430",
+    readingGroups: [
+      {
+        title: "Interoperability Protocols: MCP, ACP, A2A, and ANP",
+        link: "https://arxiv.org/abs/2505.02279"
+      },
+      {
+        title: "Chinchilla Scaling Laws",
+        link: "https://arxiv.org/abs/2203.15556"
+      }
+    ],
     reading: "Jurafsky & Martin Ch. 3",
     readingLink: "https://web.stanford.edu/~jurafsky/slp3/3.pdf",
     labs: [
       {
-        title: "Data Processing for N-Grams",
-        link: "https://colab.research.google.com/drive/1AVRooWlPXLxNrREvGt_DQvfRZS6Q2_8b"
+        title: "N-Grams Data Processing",
+        link: "https://colab.research.google.com/drive/16jeUZhERNq4DaVU0g9m7S0Zd4HRQMfO6"
       },
       {
-        title: "N-Grams and OOV Words",
+        title: "N-Grams OOV Words",
         link: "https://colab.research.google.com/drive/1bSeH7jy3F8sgdPTDlYu8gdJW1IvuvucX"
       },
       {
@@ -127,12 +156,21 @@ export const scheduleData = [
     homework: "Assignment 4: Autocomplete",
     homeworkLink: "/assignments/hw4",
   },
-  { 
-    week: 6, 
-    date: "October 26",
-    topic: "Word Modeling with Self-Supervision", 
-    videoLink: "https://shorturl.at/ZlCFd",
-    slidesLink: "https://docs.google.com/presentation/d/1VBswMU5Van3pSyxOJX68jgxJfXC4xJ7nhvvz-f0yFpQ",
+  {
+    week: 7,
+    date: "March 1",
+    topic: "Midterm Exam",
+  },
+  {
+    week: 8,
+    date: "March 8",
+    topic: "Spring Break (Holiday)",
+  },
+  {
+    week: 9,
+    date: "March 15",
+    topic: "Word Modeling",
+    slidesLink: "https://docs.google.com/presentation/d/1kesXmMT5rdxPMdeQ1EnKvcfwk8Z8vJez/",
     description: "Perhaps the most influential paper to have come out of the natural language community is the word2vec paper. This week's lecture reviews word models (including word2vec as well as continuous bags of words) and the embeddings / representations that they create.",
     lecturingTopics: [
       "Embeddings with Continuous Bag of Words (CBOW)",
@@ -140,66 +178,34 @@ export const scheduleData = [
       "Intrinsic and Extrinsic Evaluation",
       "From Words to Sentences"
     ],
-    readingGroup: "Learning Text Similarity with Siamese Recurrent Networks",
-    readingGroupLink: "https://aclanthology.org/W16-1617/",
-    labs: [
+    readingGroups: [
       {
-        title: "Laboratory - Word Embeddings with CBOW",
-        link: "https://colab.research.google.com/drive/1gVv-5zFenoJM9My6A3vvqYzte2gSXAT3"
+        title: "Word2Vec (Mikolov et al.)",
+        link: "https://proceedings.neurips.cc/paper_files/paper/2013/file/9aa42b31882ec039965f3c4923ce901b-Paper.pdf"
       },
       {
-        title: "Laboratory - Mikolov's Word2Vec (Optional)",
+        title: "JEPA",
+        link: "https://arxiv.org/abs/2509.14252"
+      }
+    ],
+    labs: [
+      {
+        title: "CBOW Word Embeddings",
+        link: "https://colab.research.google.com/drive/1lknBFuNeVr7-AvQx4vKvCQfVkL_za65Z"
+      },
+      {
+        title: "Word2Vec in C (Optional)",
         link: "pdfs/lab-6.pdf"
       }
     ],
     homework: "Assignment 5: Word Embeddings",
     homeworkLink: "/assignments/hw5",
-    homeworkDue: "November 9",
   },
-  { 
-    week: 7, 
-    date: "November 2",
-    topic: "Introduction to Sequential Modeling", 
-    videoLink: "https://shorturl.at/BDte5",
-    slidesLink: "https://docs.google.com/presentation/d/1O9XM6HCLdlCzU9MjfaVx48HlXnmY81M-_eXkIDC9N2Y",
-    description: "Sequence relates to the order by which we see information. This week, we will learn about the modeling of sequences from Hidden Markov Models (HMMs) to Recurrent Neural Networks (RNNs) and memory gating mechanisms like LSTMs.",
-    lecturingTopics: [
-      "Hidden Markov Models (HMMs) & Viterbi Algorithm",
-      "Recurrent Neural Networks (RNNs)",
-      "Vanishing and Exploding Gradients",
-      "Memory Gating - GRUs and LSTMs"
-    ],
-    application: "PoS Tagging, NER, and Machine Translation",
-    readingGroups: [
-      {
-        title: "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
-        link: "https://arxiv.org/abs/2512.02556"
-      },
-      {
-        title: "Distributed Representations of Words and Phrases and their Compositionality (Mikolov et al.)",
-        link: "https://arxiv.org/abs/1310.4546"
-      }
-    ],
-    labs: [
-      {
-        title: "Laboratory - Serving an LLM (GCP/Cloud)",
-        link: "pdfs/lab-7.1-gcp.pdf"
-      },
-      {
-        title: "Laboratory - Serving an LLM (NEU/HPC)",
-        link: "pdfs/lab-7.2-hpc.pdf"
-      }
-    ],
-    homework: "Assignment 6: RNN Implementation",
-    homeworkLink: "/assignments/hw6",
-    homeworkDue: "November 16",
-  },
-  { 
-    week: 8, 
-    date: "November 9",
-    topic: "Attention and the Transformer Model", 
-    videoLink: "https://shorturl.at/ve4By",
-    slidesLink: "https://docs.google.com/presentation/d/17N-1L9D8sX0NHtgMlL-itjjgqqdgochR8KHVuLlBkZ8",
+  {
+    week: 10,
+    date: "March 22",
+    topic: "Transformer Modeling",
+    slidesLink: "https://docs.google.com/presentation/d/1L2UfukJVr2f6Lf3A6v3OIaPp9upmjqdP",
     description: "Attention models have been the leap forward that are the fundamental building blocks to modern machine learning today, including the essential ingredients for Large Language Models. We'll go deep into attention layers in neural networks, building our own from scratch.",
     lecturingTopics: [
       "Introduction to Attention Modeling",
@@ -209,38 +215,37 @@ export const scheduleData = [
     ],
     readingGroups: [
       {
-        title: "On the Difficulty of Training RNNs (Pascanu et al.)",
-        link: "https://arxiv.org/abs/1211.5063"
+        title: "Sparse Mixture of Experts (DeepSeek Paper)",
+        link: "https://arxiv.org/abs/2412.19437v2"
       },
       {
-        title: "Long Short-Term Memory (Hochreiter & Schmidhuber)",
-        link: "https://www.bioinf.jku.at/publications/older/2604.pdf"
+        title: "Alignment (OpenAI)",
+        link: "https://arxiv.org/abs/2203.02155"
       }
     ],
     labs: [
       {
-        title: "Dot Products and Attention Masking",
-        link: "https://colab.research.google.com/drive/1g8lHyNkHDoO_U-d8GBQMi_ElzQxiK9kr"
+        title: "Attention Mechanism",
+        link: "https://colab.research.google.com/drive/10SDgUL4px6M_R7-4c1EDHEx0neck2ZOq"
       },
       {
-        title: "Masking and Multi-Head Attention",
-        link: "https://colab.research.google.com/drive/1kglB1WwtoUvifGPiAmv09aBrsIsUab9e"
+        title: "Self-Supervised Masking",
+        link: "https://colab.research.google.com/drive/1j8tjxiN0G9ehF4VfihVqd2-m3QafDh1I"
       },
       {
-        title: "Positional Encoding in Transformers",
-        link: "https://colab.research.google.com/drive/1m8vo9xpdVyZgaaC7BWZa2oge64Bvdu5Z"
+        title: "Positional Encoding",
+        link: "https://colab.research.google.com/drive/1L3WUB6fMTO4WEKnqPmdsqtMeiCkX2VCv"
       }
     ],
-    homework: "Assignment 7: Transformers",
-    homeworkLink: "/assignments/hw7",
-    homeworkDue: "November 23",
+    homework: "Assignment 6: Transformers",
+    homeworkLink: "/assignments/hw6",
+    homeworkPdf: "pdfs/assignment-7.pdf",
   },
-  { 
-    week: 9, 
-    date: "November 16",
-    topic: "Introduction to Large Language Modeling (LLMs)", 
-    videoLink: "http://www.youtube.com",
-    slidesLink: "https://docs.google.com/presentation/d/1DEjbhdSk8wxOVjWYKpWEJ79aGTtXpQJo386kEU8eYKM",
+  {
+    week: 11,
+    date: "March 29",
+    topic: "LLM Introduction",
+    slidesLink: "https://docs.google.com/presentation/d/1nMyC1w6ItzDjDw3xXLJeRN0DOyZu1QiAh9lDMe-mn3A",
     description: "This week, we introduce large language models using the fundamentals that you have learned, from perplexity to transformer layers for pre-training. We'll focus on techniques from OpenAI, Anthropic, Amazon, and Google.",
     lecturingTopics: [
       "System Design for LLM Applications",
@@ -250,102 +255,102 @@ export const scheduleData = [
     ],
     readingGroups: [
       {
-        title: "Attention is All You Need",
-        link: "https://arxiv.org/abs/1706.03762"
+        title: "RAG (Lewis et al.)",
+        link: "https://arxiv.org/abs/2005.11401"
       },
       {
-        title: "BERT: Pre-training of Deep Bidirectional Transformers",
-        link: "https://arxiv.org/abs/1810.04805"
+        title: "Chain of Thought Reasoning",
+        link: "https://arxiv.org/abs/2201.11903"
       }
     ],
-    lab: "Laboratory - SFT with LoRA and Reward Learning (Optional)",
-    labLink: "https://colab.research.google.com/drive/15AibeUrZ_p5vd6beYriVOl_-iqCBGuwv",
+    labs: [
+      {
+        title: "LLM Serve (GCP)",
+        link: "pdfs/lab-7.1-gcp.pdf"
+      },
+      {
+        title: "LLM Serve (HPC)",
+        link: "pdfs/lab-7.2-hpc.pdf"
+      },
+      {
+        title: "SFT (Optional)",
+        link: "https://colab.research.google.com/drive/1u8DDFEiCC2yJgQIfbCOY4_aN06MJeUfv"
+      }
+    ],
     homework: "Project Proposal",
     homeworkLink: "/assignments/project-proposal",
   },
-  { 
-    week: 10, 
-    date: "November 23",
-    topic: "Practically Leveraging LLMs and Lifecycles", 
-    videoLink: "http://www.youtube.com",
-    slidesLink: "https://docs.google.com/presentation/d/1EaAI6f5lu2YgMn7-waIb9235zRzYAC6x4izfy6ma2DE",
-    description: "Explore common approaches to optimally leverage LLMs for bespoke applications, attacking limitations like knowledge gaps, hallucinations, and logical reasoning problems. We'll also cover RLHF and the lifecycle of system design.",
+  {
+    week: 12,
+    date: "April 5",
+    topic: "LLM Systems",
+    slidesLink: "https://docs.google.com/presentation/d/1Kh1rLlQ3rAK4BuRPPyWXG5d_Ba_39n-_/",
+    description: "Explore common approaches to optimally leverage LLMs for bespoke applications, attacking limitations like knowledge gaps, hallucinations, and logical reasoning problems. We'll also cover RLHF and the lifecycle of LLM system design.",
     lecturingTopics: [
       "Retrieval Augmented Generation (RAG)",
-      "In Context Learning and Prompt Engineering",
+      "In-Context Learning and Prompt Engineering",
       "Aligning LLMs via Instruction Following",
       "Reinforcement Learning with Human Feedback (RLHF)"
     ],
     readingGroups: [
       {
-        title: "Training Language Models to Follow Instructions with Human Feedback (OpenAI)",
-        link: "https://arxiv.org/abs/2203.02155"
+        title: "RSI",
+        link: "https://arxiv.org/abs/2607.07663"
       },
       {
-        title: "Retrieval Augmented Generation for Knowledge Intensive NLP Tasks (Lewis et al.)",
-        link: "https://arxiv.org/abs/2005.11401"
+        title: "LLM Diffusion Models (LLaDA)",
+        link: "https://arxiv.org/abs/2502.09992"
       }
     ],
-    // lab: "Laboratory - Instruction Following, RLHF (Optional)",
-    // labLink: "https://colab.research.google.com/drive/1ogy2_MEcMEFrJGiS7XwtEElwnV7bY_p5",
-    // labLink: "https://colab.research.google.com/github/huggingface/cookbook/blob/main/notebooks/en/fine_tuning_llm_grpo_trl.ipynb",
-    lab: "Chain of Thought Reasoning",
-    labLink: "https://colab.research.google.com/drive/19pzpGRj8-OSzHlyprvRCIETk-U0VHd_j"
+    lab: "Detoxifying RLHF (Optional)",
+    labLink: "https://colab.research.google.com/drive/1ogy2_MEcMEFrJGiS7XwtEElwnV7bY_p5",
   },
-  { 
-    week: 11, 
-    date: "November 30",
-    topic: "Agentic Workflows", 
-    videoLink: "http://www.youtube.com",
-    slidesLink: "https://docs.google.com/presentation/d/1L5QHFg79vEvSm0DvIwTXfU1xkGmKcPNR2bKnu7qBIsY",
-    description: "We discuss the most cutting edge approaches to leveraging LLMs in practice: agentic workflows. We will discuss how to build agents with LLMs and program-aided prompting to create intelligent agents that can perform complex tasks.",
+  {
+    week: 13,
+    date: "April 12",
+    topic: "Agents and Applications",
+    description: "We discuss the most cutting-edge approaches to leveraging LLMs in practice: agentic workflows. We will discuss how to build agents with LLMs, tool calling, and multi-agent architectures to create intelligent systems that can perform complex tasks.",
     lecturingTopics: [
-      "Intelligent Agents with Program-Aided LLMs",
+      "Intelligent Agents and Tool-Use Loops",
       "NLP Systems Engineering Diagrams",
       "Creating and Evaluating Agentic Workflows",
       "Agent Communications and Standardization"
     ],
     readingGroups: [
       {
-        title: "Chain of Thought Reasoning",
-        link: "https://arxiv.org/abs/2201.11903"
+        title: "Agent Swarms and Multi-Agent",
+        link: "https://arxiv.org/abs/2305.14325"
       },
       {
-        title: "Low Rank Adaptation of Large Language Models (LoRA)",
-        link: "https://arxiv.org/abs/2106.09685"
+        title: "Agent Skills",
+        link: "https://arxiv.org/abs/2602.12430"
       }
     ],
     labs: [
       {
-        title: "Reward Learning (GRPO-Detoxification) - Optional",
-        link: "https://colab.research.google.com/drive/15AibeUrZ_p5vd6beYriVOl_-iqCBGuwv"
+        title: "Tooling for Agents (Optional)"
       },
       {
-        title: "Agentic Tool and the ReACT Framework",
-        link: "https://colab.research.google.com/drive/1ke2JtAR7gMH6UrRPL-ypO-nYEyKl8Eyi"
-      },
-      {
-        title: "A Chatspace for Humans and Agents",
-        link: "https://colab.research.google.com/drive/1PLgySrTog2R7TFC2v8NHj9kaFsnE4Cgr"
+        title: "OpenClaw (Optional)"
       }
     ],
   },
-  { 
-    week: 12, 
-    date: "December 7",
-    topic: "Project Demonstrations Day", 
-    description: "Deploy and show off your domain-specific LLM and pitch your startup idea! Review the guidelines at the Final Project Website.",
-    slidesLink: "https://docs.google.com/presentation/d/1iohRvA9nXzLkggpyO546V1x_0K4W1nuDhS0DKqcPK0s",
+  {
+    week: 14,
+    date: "April 19",
+    topic: "Project Presentations",
+    slidesLink: "https://docs.google.com/presentation/d/1cbfkMDNZVq5iklhuAhR1gzlYX29g2Ithx6TcYoTOKqA",
+    description: "Deploy and show off your domain-specific LLM and pitch your project! Review the guidelines on the Final Project page.",
     lecturingTopics: [
-      "Final Project Presentations (1 minute each)",
+      "Final Project Presentations",
       "Future Directions in NLP",
     ],
     homework: "Final Report",
     homeworkLink: "/assignments/final-project",
   },
-  { 
-    week: 13, 
-    date: "December 14",
-    topic: "Final Exam", 
+  {
+    week: 15,
+    date: "April 26",
+    topic: "Final Examination",
   }
 ];
