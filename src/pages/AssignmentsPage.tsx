@@ -8,12 +8,22 @@ import { FileText, FlaskConical, Rocket, ArrowRight, Calendar } from "lucide-rea
 import { resolveAssetPath } from "../utils/resolveAssetPath";
 
 export default function AssignmentsPage() {
-  const homeworks = courseData.schedule.filter(item => 
-    item.homework && 
-    !item.homework.toLowerCase().includes('project') &&
-    !item.homework.toLowerCase().includes('final report') &&
-    !(item.homeworkLink && item.homeworkLink.includes('final-project'))
-  );
+  const homeworks = courseData.schedule.flatMap((item: any) => {
+    const entries: Array<{ homework: string; homeworkLink?: string; week: number; date?: string }> = [];
+    if (item.homework) {
+      entries.push({ homework: item.homework, homeworkLink: item.homeworkLink, week: item.week, date: item.date });
+    }
+    if (item.homeworks) {
+      item.homeworks.forEach((hw: any) => {
+        entries.push({ homework: hw.title, homeworkLink: hw.link, week: item.week, date: item.date });
+      });
+    }
+    return entries.filter(entry =>
+      !entry.homework.toLowerCase().includes('project') &&
+      !entry.homework.toLowerCase().includes('final report') &&
+      !(entry.homeworkLink && entry.homeworkLink.includes('final-project'))
+    );
+  });
 
   const labs = courseData.schedule.flatMap(item => {
     const weekLabs = [];
@@ -70,7 +80,7 @@ export default function AssignmentsPage() {
                 >
                   <div className="p-6 bg-white border border-black/5 hover:border-brand-red transition-all neo-brutalism hover:-translate-y-1">
                     <div className="flex justify-between items-start mb-2">
-                       <Badge className="bg-brand-black text-white rounded-none text-[10px]">Week {hw.week}</Badge>
+                       <Badge className="bg-brand-black text-white rounded-none text-[10px]">Due {hw.date ?? `Week ${hw.week}`}</Badge>
                     </div>
                     <h3 className="text-lg font-black mb-4 leading-tight group-hover:text-brand-red transition-colors">
                       {hw.homework}

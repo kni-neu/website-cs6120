@@ -9,9 +9,9 @@
 | 07 | Mar 01 | **Midterm Exam** | — |
 | 08 | Mar 08 | **Holiday: Spring Break** | — |
 | 09 | Mar 15 | Word Modeling | [HW4](#/assignments/hw4) |
-| 10 | Mar 22 | Transformer Modeling | [HW5](#/assignments/hw5) |
-| 11 | Mar 29 | LLM Introduction | [HW6](#/assignments/hw6) & [Proposal](#/assignments/project-proposal) |
-| 12 | Apr 05 | LLM Systems | — |
+| 10 | Mar 22 | Transformer Modeling | — |
+| 11 | Mar 29 | LLM Introduction | [HW5](#/assignments/hw5) & [Proposal](#/assignments/project-proposal) |
+| 12 | Apr 05 | LLM Systems | [HW6](#/assignments/hw6) |
 | 13 | Apr 12 | Agents and Applications | — |
 | 14 | Apr 19 | Project Presentations | [Final Report](#/assignments/final-project) |
 | 15 | Apr 26 | **Final Examination** | — |

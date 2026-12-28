@@ -82,47 +82,68 @@ export const courseData = {
 };
 
 // Assignment metadata derived from the schedule — the single source of truth.
-// `released` is the assignment's own week; `due` is the date the NEXT homework is
-// released (this naturally makes the last assignment due on the Project Proposal
-// date) unless the schedule entry sets an explicit `homeworkDue`. PDFs follow the hwN -> assignment-N.pdf naming convention.
+// Every graded item in `scheduleData` (single `homework` or `homeworks` list)
+// sits on the week it is DUE, so `due` is always that week's `date`.
+// `released` comes from `homeworkReleased` / `released` (defaulting to the
+// first lecture date for projects). PDFs follow the hwN -> assignment-N.pdf convention.
 export interface AssignmentMeta {
   released: string;
   due: string | null;
   pdf?: string;
 }
 
-// Weeks that assign or collect graded work, in schedule order. Projects stay in
-// this list so a regular homework's due date can still point at the next item.
-const gradedWeeks = scheduleData.filter(
-  (w: any) => w.homework && w.homeworkLink
-) as any[];
-
 const firstLectureDate =
-  (scheduleData.find((w: any) => w.homework) as any)?.date ?? scheduleData[0].date;
+  (scheduleData.find((w: any) => w.lecturingTopics) as any)?.date ?? scheduleData[0].date;
+
+const projectPdf: Record<string, string> = {
+  "project-proposal": "pdfs/project-proposal.pdf",
+  "final-project": "pdfs/project-description.pdf",
+};
+
+const allGradedItems = scheduleData.flatMap((w: any) => {
+  const items: Array<{ link: string; due: string; released?: string; pdf?: string }> = [];
+  if (w.homework && w.homeworkLink) {
+    items.push({
+      link: w.homeworkLink,
+      due: w.homeworkDue ?? w.date,
+      released: w.homeworkReleased,
+      pdf: w.homeworkPdf,
+    });
+  }
+  if (w.homeworks) {
+    for (const hw of w.homeworks) {
+      if (hw.link) {
+        items.push({
+          link: hw.link,
+          due: hw.due ?? w.date,
+          released: hw.released,
+          pdf: hw.pdf,
+        });
+      }
+    }
+  }
+  return items;
+});
 
 export const assignmentMeta: Record<string, AssignmentMeta> = Object.fromEntries(
-  gradedWeeks.map((w: any, i: number) => {
-    const id: string = w.homeworkLink.split("/").pop();
-
-    // Projects (proposal, final report) are introduced at the start of the
-    // semester and discussed throughout, so their schedule `date` is the DUE
-    // date, not a release date.
-    if (w.homeworkLink.includes("project")) {
-      const projectPdf: Record<string, string> = {
-        "project-proposal": "pdfs/project-proposal.pdf",
-        "final-project": "pdfs/project-description.pdf",
-      };
-      return [id, { released: firstLectureDate, due: w.date, pdf: projectPdf[id] }];
+  allGradedItems.map((item) => {
+    const id: string = item.link.split("/").pop()!;
+    if (item.link.includes("project")) {
+      return [
+        id,
+        {
+          released: item.released ?? firstLectureDate,
+          due: item.due,
+          pdf: item.pdf ?? projectPdf[id],
+        },
+      ];
     }
-
-    // Regular homework: released on its own week, due when the next graded item
-    // is released (this makes the last homework due on the proposal's date).
     return [
       id,
       {
-        released: w.date,
-        due: w.homeworkDue ?? gradedWeeks[i + 1]?.date ?? null,
-        pdf: w.homeworkPdf ?? (/^hw\d+$/.test(id) ? `pdfs/assignment-${id.slice(2)}.pdf` : undefined),
+        released: item.released ?? firstLectureDate,
+        due: item.due,
+        pdf: item.pdf ?? (/^hw\d+$/.test(id) ? `pdfs/assignment-${id.slice(2)}.pdf` : undefined),
       },
     ];
   })

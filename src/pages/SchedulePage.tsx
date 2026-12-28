@@ -30,8 +30,9 @@ export default function SchedulePage() {
         <div className="grid grid-cols-1 gap-12">
           {courseData.schedule.map((weekItem: any, idx) => {
             const week = weekItem; // Use a more flexible type for iteration
-            // Projects are DUE on their schedule date; homeworks are RELEASED on theirs.
-            const isProject = !!week.homeworkLink && week.homeworkLink.includes("project");
+            const allHomeworks: Array<{ title: string; link?: string }> = [];
+            if (week.homework) allHomeworks.push({ title: week.homework, link: week.homeworkLink });
+            if (week.homeworks) allHomeworks.push(...week.homeworks);
             return (
               <motion.div 
                 key={week.week + (week.date || idx)}
@@ -128,7 +129,7 @@ export default function SchedulePage() {
                 {/* Detailed Activities */}
                 <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
                   {/* Submissions */}
-                  {(week.lab || week.homework || (week.labs && week.labs.length > 0)) && (
+                  {(week.lab || allHomeworks.length > 0 || (week.labs && week.labs.length > 0)) && (
                     <div className="space-y-6">
                       <span className="text-[10px] uppercase font-black tracking-widest text-gray-400 block mb-[-8px]">Submissions</span>
                       <div className="space-y-4 pt-4 border-t border-black/5">
@@ -166,36 +167,39 @@ export default function SchedulePage() {
                           ));
                         })()}
 
-                        {week.homework && (
-                          <div className="flex gap-3">
-                            {isProject ? (
-                              <Rocket className="w-5 h-5 text-brand-red shrink-0 mt-1" />
-                            ) : (
-                              <PenTool className="w-5 h-5 text-brand-red shrink-0 mt-1" />
-                            )}
-                            <div>
-                              <span className="text-[10px] uppercase font-black tracking-widest text-gray-400 block mb-1">{isProject ? "Project (Due)" : "Homework Assigned"}</span>
-                              {week.homeworkLink ? (
-                                week.homeworkLink.startsWith('http') || week.homeworkLink.endsWith('.pdf') ? (
-                                  <a 
-                                    href={week.homeworkLink.startsWith('http') ? week.homeworkLink : resolveAssetPath(week.homeworkLink)} 
-                                    target="_blank" 
-                                    rel="noreferrer" 
-                                    className="text-sm font-bold text-brand-red hover:underline decoration-2 underline-offset-4 decoration-current transition-all leading-tight block"
-                                  >
-                                    {week.homework}
-                                  </a>
-                                ) : (
-                                  <Link to={week.homeworkLink} className="text-sm font-bold text-brand-red hover:underline decoration-2 underline-offset-4 decoration-current transition-all leading-tight block">
-                                    {week.homework}
-                                  </Link>
-                                )
+                        {allHomeworks.map((hwItem, hIdx) => {
+                          const isProject = !!hwItem.link && hwItem.link.includes("project");
+                          return (
+                            <div key={hIdx} className="flex gap-3">
+                              {isProject ? (
+                                <Rocket className="w-5 h-5 text-brand-red shrink-0 mt-1" />
                               ) : (
-                                <p className="text-sm font-bold leading-tight">{week.homework}</p>
+                                <PenTool className="w-5 h-5 text-brand-red shrink-0 mt-1" />
                               )}
+                              <div>
+                                <span className="text-[10px] uppercase font-black tracking-widest text-gray-400 block mb-1">{isProject ? "Project Due" : "Homework Due"}</span>
+                                {hwItem.link ? (
+                                  hwItem.link.startsWith('http') || hwItem.link.endsWith('.pdf') ? (
+                                    <a 
+                                      href={hwItem.link.startsWith('http') ? hwItem.link : resolveAssetPath(hwItem.link)} 
+                                      target="_blank" 
+                                      rel="noreferrer" 
+                                      className="text-sm font-bold text-brand-red hover:underline decoration-2 underline-offset-4 decoration-current transition-all leading-tight block"
+                                    >
+                                      {hwItem.title}
+                                    </a>
+                                  ) : (
+                                    <Link to={hwItem.link} className="text-sm font-bold text-brand-red hover:underline decoration-2 underline-offset-4 decoration-current transition-all leading-tight block">
+                                      {hwItem.title}
+                                    </Link>
+                                  )
+                                ) : (
+                                  <p className="text-sm font-bold leading-tight">{hwItem.title}</p>
+                                )}
+                              </div>
                             </div>
-                          </div>
-                        )}
+                          );
+                        })}
                       </div>
                     </div>
                   )}

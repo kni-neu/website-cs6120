@@ -35,8 +35,6 @@ export const scheduleData = [
         title: "Apptainer Containerization"
       }
     ],
-    homework: "Assignment 1: A First Look at Processing Language",
-    homeworkLink: "/assignments/hw1",
   },
   {
     week: 3,
@@ -57,8 +55,9 @@ export const scheduleData = [
     readingLink: "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
     lab: "Laboratory - Naïve Bayes",
     labLink: "https://colab.research.google.com/drive/1U6W0FAV1iBCb1Qvf2oK5CT_c6drkGPPo",
-    homework: "Assignment 2: Text Classification",
-    homeworkLink: "/assignments/hw2",
+    homework: "Assignment 1: A First Look at Processing Language",
+    homeworkLink: "/assignments/hw1",
+    homeworkReleased: "January 25",
   },
   {
     week: 4,
@@ -91,8 +90,9 @@ export const scheduleData = [
         title: "GPU Lab - Training"
       }
     ],
-    homework: "Assignment 3: Autocorrect",
-    homeworkLink: "/assignments/hw3",
+    homework: "Assignment 2: Text Classification",
+    homeworkLink: "/assignments/hw2",
+    homeworkReleased: "February 1",
   },
   {
     week: 5,
@@ -137,8 +137,9 @@ export const scheduleData = [
         link: "https://colab.research.google.com/drive/1zbnUhylOp6psg5nZTU-ZS9NBKLVMR0jy"
       }
     ],
-    homework: "Assignment 4: Autocomplete",
-    homeworkLink: "/assignments/hw4",
+    homework: "Assignment 3: Autocorrect",
+    homeworkLink: "/assignments/hw3",
+    homeworkReleased: "February 8",
   },
   {
     week: 7,
@@ -182,8 +183,9 @@ export const scheduleData = [
         link: "pdfs/lab-6.pdf"
       }
     ],
-    homework: "Assignment 5: Word Embeddings",
-    homeworkLink: "/assignments/hw5",
+    homework: "Assignment 4: Autocomplete",
+    homeworkLink: "/assignments/hw4",
+    homeworkReleased: "February 22",
   },
   {
     week: 10,
@@ -221,9 +223,6 @@ export const scheduleData = [
         link: "https://colab.research.google.com/drive/1ZaOYvuyz-duhVQIVicCBLuav9EvpekQ-"
       }
     ],
-    homework: "Assignment 6: Transformers",
-    homeworkLink: "/assignments/hw6",
-    homeworkPdf: "pdfs/assignment-7.pdf",
   },
   {
     week: 11,
@@ -261,8 +260,17 @@ export const scheduleData = [
         link: "https://colab.research.google.com/drive/19Hguje7qoc6C9ZQFVMpU61dRFuAK9wRU"
       }
     ],
-    homework: "Project Proposal",
-    homeworkLink: "/assignments/project-proposal",
+    homeworks: [
+      {
+        title: "Assignment 5: Word Embeddings",
+        link: "/assignments/hw5",
+        released: "March 15",
+      },
+      {
+        title: "Project Proposal",
+        link: "/assignments/project-proposal",
+      },
+    ],
   },
   {
     week: 12,
@@ -288,6 +296,9 @@ export const scheduleData = [
     ],
     lab: "Chain of Thought Reasoning",
     labLink: "https://colab.research.google.com/drive/1rkP-82bx0mnSlCiW8smO05A1SpHYABTF",
+    homework: "Assignment 6: Transformers",
+    homeworkLink: "/assignments/hw6",
+    homeworkReleased: "March 22",
   },
   {
     week: 13,
