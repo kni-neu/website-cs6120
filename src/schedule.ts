@@ -29,10 +29,11 @@ export const scheduleData = [
       },
       {
         title: "Docker Containerization",
-        link: "pdfs/lab-2.pdf"
+        link: "pdfs/lab-2-docker.pdf"
       },
       {
-        title: "Apptainer Containerization"
+        title: "Apptainer Containerization",
+	link: "pdfs/lab-2-apptainer.pdf"
       }
     ],
   },
