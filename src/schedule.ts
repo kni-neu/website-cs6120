@@ -19,20 +19,8 @@ export const scheduleData = [
     application: "Machine Translation, Summarization, and Chatbots",
     reading: "Jurafsky & Martin Ch. 1; Linear Algebra and Gradients",
     readingLink: "https://web.stanford.edu/class/cs224n/readings/gradient-notes.pdf",
-    labs: [
-      {
-        title: "Intro to GCP",
-        link: "pdfs/lab-1.pdf"
-      },
-      {
-        title: "Docker Containerization",
-        link: "pdfs/lab-2-docker.pdf"
-      },
-      {
-        title: "Apptainer Containerization",
-	      link: "pdfs/lab-2-apptainer.pdf"
-      }
-    ],
+    lab: "Intro to GCP",
+    link: "pdfs/lab-1.pdf",
   },
   {
     week: 3,
@@ -51,8 +39,20 @@ export const scheduleData = [
     readingGroupLink: "https://github.com/karpathy/autoresearch",
     reading: "Jurafsky & Martin Ch. 4",
     readingLink: "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
-    lab: "Laboratory - Naïve Bayes",
-    labLink: "https://colab.research.google.com/drive/1U6W0FAV1iBCb1Qvf2oK5CT_c6drkGPPo",
+    labs: [
+      {
+        title: "Docker Containerization",
+        link: "pdfs/lab-2-docker.pdf"
+      },
+      {
+        title: "Apptainer Containerization",
+	      link: "pdfs/lab-2-apptainer.pdf"
+      },
+      {
+        title: "Laboratory - Naïve Bayes (Optional)",
+        link: "https://colab.research.google.com/drive/1U6W0FAV1iBCb1Qvf2oK5CT_c6drkGPPo"
+      }
+    ],
     homework: "Assignment 1: A First Look at Processing Language",
     homeworkLink: "/assignments/hw1",
     homeworkReleased: "January 25",
