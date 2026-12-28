@@ -25,15 +25,12 @@ export const scheduleData = [
         link: "pdfs/lab-1.pdf"
       },
       {
-        title: "Intro to NEU HPC"
-      },
-      {
         title: "Docker Containerization",
         link: "pdfs/lab-2-docker.pdf"
       },
       {
         title: "Apptainer Containerization",
-	link: "pdfs/lab-2-apptainer.pdf"
+	      link: "pdfs/lab-2-apptainer.pdf"
       }
     ],
   },
