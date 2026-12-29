@@ -20,7 +20,7 @@ export const scheduleData = [
     reading: "Jurafsky & Martin Ch. 1; Linear Algebra and Gradients",
     readingLink: "https://web.stanford.edu/class/cs224n/readings/gradient-notes.pdf",
     lab: "Intro to GCP",
-    link: "pdfs/lab-1.pdf",
+    labLink: "pdfs/lab-1.pdf",
   },
   {
     week: 3,
@@ -101,7 +101,7 @@ export const scheduleData = [
     week: 6,
     date: "February 22",
     topic: "Intro to Language Modeling",
-    slidesLink: "https://docs.google.com/presentation/d/1Bil62cMryeAIHDX9CcWZqbakle6Or3b3/edit?usp=drive_web&ouid=117230435864186314036",
+    slidesLink: "https://docs.google.com/presentation/d/1yXXpgjvTpBhnNXr40mrBy1_bTfKxtBOMExpvGOpgbCY",
     description: "Today we'll begin our journey to understanding LLMs by observing its origins. Dropping the 'Large' from the now-ubiquitous term 'Large Language Models', we take a look at the foundational principles that extract the relationships defining what it means to model language and how we might generate text.",
     lecturingTopics: [
       "N-Gram Models, Smoothing, and Evaluation",
@@ -153,7 +153,7 @@ export const scheduleData = [
     week: 9,
     date: "March 15",
     topic: "Word Modeling",
-    slidesLink: "https://docs.google.com/presentation/d/1kesXmMT5rdxPMdeQ1EnKvcfwk8Z8vJez/",
+    slidesLink: "https://docs.google.com/presentation/d/1ecum6LY1Hn8XVss3sIYRzUgJrrvFF0T14R4lf-BOEmo",
     description: "Perhaps the most influential paper to have come out of the natural language community is the word2vec paper. This week's lecture reviews word models (including word2vec as well as continuous bags of words) and the embeddings / representations that they create.",
     lecturingTopics: [
       "Embeddings with Continuous Bag of Words (CBOW)",
