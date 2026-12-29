@@ -61,7 +61,7 @@ export const scheduleData = [
     week: 4,
     date: "February 8",
     topic: "Low Latency Text Processing",
-    slidesLink: "https://docs.google.com/presentation/d/1NaaiOkdFXizWyrBv9lYZHUMPb3waDygW",
+    slidesLink: "https://docs.google.com/presentation/d/1bJ2Hc7FQJ8iIbYt_3tRCDCoVSZdyQ7a-rxCmoViRDfU",
     description: "One of the most widely used algorithms in practice today are autocorrecting algorithms that typically have on-device, low-latency requirements. In this lecture, we'll review elements of dynamic programming, particularly with respect to the minimum edit distance algorithm, and how we can apply these concepts to the autocorrect and autocomplete problems.",
     lecturingTopics: [
       "Representations of Language",
