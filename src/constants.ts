@@ -82,10 +82,9 @@ export const courseData = {
 };
 
 // Assignment metadata derived from the schedule — the single source of truth.
-// Every graded item in `scheduleData` (single `homework` or `homeworks` list)
-// sits on the week it is DUE, so `due` is always that week's `date`.
-// `released` comes from `homeworkReleased` / `released` (defaulting to the
-// first lecture date for projects). PDFs follow the hwN -> assignment-N.pdf convention.
+// Regular homeworks sit on the week they are ASSIGNED (with `homeworkDue` / `due`
+// giving the due date). Projects sit on the week they are DUE (released on the
+// first lecture date by default). PDFs follow the hwN -> assignment-N.pdf convention.
 export interface AssignmentMeta {
   released: string;
   due: string | null;
@@ -101,11 +100,12 @@ const projectPdf: Record<string, string> = {
 };
 
 const allGradedItems = scheduleData.flatMap((w: any) => {
-  const items: Array<{ link: string; due: string; released?: string; pdf?: string }> = [];
+  const items: Array<{ link: string; weekDate: string; due?: string; released?: string; pdf?: string }> = [];
   if (w.homework && w.homeworkLink) {
     items.push({
       link: w.homeworkLink,
-      due: w.homeworkDue ?? w.date,
+      weekDate: w.date,
+      due: w.homeworkDue,
       released: w.homeworkReleased,
       pdf: w.homeworkPdf,
     });
@@ -115,7 +115,8 @@ const allGradedItems = scheduleData.flatMap((w: any) => {
       if (hw.link) {
         items.push({
           link: hw.link,
-          due: hw.due ?? w.date,
+          weekDate: w.date,
+          due: hw.due,
           released: hw.released,
           pdf: hw.pdf,
         });
@@ -133,7 +134,7 @@ export const assignmentMeta: Record<string, AssignmentMeta> = Object.fromEntries
         id,
         {
           released: item.released ?? firstLectureDate,
-          due: item.due,
+          due: item.due ?? item.weekDate,
           pdf: item.pdf ?? projectPdf[id],
         },
       ];
@@ -141,8 +142,8 @@ export const assignmentMeta: Record<string, AssignmentMeta> = Object.fromEntries
     return [
       id,
       {
-        released: item.released ?? firstLectureDate,
-        due: item.due,
+        released: item.released ?? item.weekDate,
+        due: item.due ?? null,
         pdf: item.pdf ?? (/^hw\d+$/.test(id) ? `pdfs/assignment-${id.slice(2)}.pdf` : undefined),
       },
     ];

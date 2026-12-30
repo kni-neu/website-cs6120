@@ -30,8 +30,8 @@ export default function SchedulePage() {
         <div className="grid grid-cols-1 gap-12">
           {courseData.schedule.map((weekItem: any, idx) => {
             const week = weekItem; // Use a more flexible type for iteration
-            const allHomeworks: Array<{ title: string; link?: string }> = [];
-            if (week.homework) allHomeworks.push({ title: week.homework, link: week.homeworkLink });
+            const allHomeworks: Array<{ title: string; link?: string; due?: string }> = [];
+            if (week.homework) allHomeworks.push({ title: week.homework, link: week.homeworkLink, due: week.homeworkDue });
             if (week.homeworks) allHomeworks.push(...week.homeworks);
             return (
               <motion.div 
@@ -177,7 +177,7 @@ export default function SchedulePage() {
                                 <PenTool className="w-5 h-5 text-brand-red shrink-0 mt-1" />
                               )}
                               <div>
-                                <span className="text-[10px] uppercase font-black tracking-widest text-gray-400 block mb-1">{isProject ? "Project Due" : "Homework Due"}</span>
+                                <span className="text-[10px] uppercase font-black tracking-widest text-gray-400 block mb-1">{isProject ? "Project Due" : "Homework Assigned"}</span>
                                 {hwItem.link ? (
                                   hwItem.link.startsWith('http') || hwItem.link.endsWith('.pdf') ? (
                                     <a 
@@ -195,6 +195,11 @@ export default function SchedulePage() {
                                   )
                                 ) : (
                                   <p className="text-sm font-bold leading-tight">{hwItem.title}</p>
+                                )}
+                                {!isProject && hwItem.due && (
+                                  <span className="text-xs font-semibold text-gray-500 block mt-1">
+                                    Due {hwItem.due}
+                                  </span>
                                 )}
                               </div>
                             </div>

@@ -11,11 +11,11 @@ export default function AssignmentsPage() {
   const homeworks = courseData.schedule.flatMap((item: any) => {
     const entries: Array<{ homework: string; homeworkLink?: string; week: number; date?: string }> = [];
     if (item.homework) {
-      entries.push({ homework: item.homework, homeworkLink: item.homeworkLink, week: item.week, date: item.date });
+      entries.push({ homework: item.homework, homeworkLink: item.homeworkLink, week: item.week, date: item.homeworkDue ?? item.date });
     }
     if (item.homeworks) {
       item.homeworks.forEach((hw: any) => {
-        entries.push({ homework: hw.title, homeworkLink: hw.link, week: item.week, date: item.date });
+        entries.push({ homework: hw.title, homeworkLink: hw.link, week: item.week, date: hw.due ?? item.date });
       });
     }
     return entries.filter(entry =>
