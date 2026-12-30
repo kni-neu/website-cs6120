@@ -20,7 +20,7 @@ export const scheduleData = [
     reading: "Jurafsky & Martin Ch. 1; Linear Algebra and Gradients",
     readingLink: "https://web.stanford.edu/class/cs224n/readings/gradient-notes.pdf",
     lab: "Intro to GCP",
-    labLink: "pdfs/lab-1.pdf",
+    labLink: "pdfs/lab-intro-gcp.pdf",
     homework: "Assignment 1: A First Look at Processing Language",
     homeworkLink: "/assignments/hw1",
     homeworkDue: "February 1",
@@ -45,11 +45,11 @@ export const scheduleData = [
     labs: [
       {
         title: "Docker Containerization",
-        link: "pdfs/lab-2-docker.pdf"
+        link: "pdfs/lab-docker.pdf"
       },
       {
         title: "Apptainer Containerization",
-	      link: "pdfs/lab-2-apptainer.pdf"
+        link: "pdfs/lab-apptainer.pdf"
       },
       {
         title: "Laboratory - Naïve Bayes (Optional)",
@@ -181,7 +181,7 @@ export const scheduleData = [
       },
       {
         title: "Word2Vec in C (Optional)",
-        link: "pdfs/lab-6.pdf"
+        link: "pdfs/lab-word2vec-c.pdf"
       }
     ],
     homework: "Assignment 5: Word Embeddings",
@@ -253,11 +253,11 @@ export const scheduleData = [
     labs: [
       {
         title: "LLM Serve (GCP)",
-        link: "pdfs/lab-7.1-gcp.pdf"
+        link: "pdfs/lab-project-ollama.pdf"
       },
       {
         title: "LLM Serve (HPC)",
-        link: "pdfs/lab-7.2-hpc.pdf"
+        link: "pdfs/lab-project-hpc.pdf"
       },
       {
         title: "SFT with LoRA and Reward Learning (Optional)",
