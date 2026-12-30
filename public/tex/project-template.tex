@@ -1,11 +1,11 @@
 \documentclass[paper=a4, fontsize=11pt]{scrartcl} % A4 paper and 11pt font size
 
 \newcommand{\assignment}{Final Project Template}
-\newcommand{\duedate}{April 2027}
+\newcommand{\duedate}{April 19, 2027}
 \input{include/hw-template.tex}
 \author{
     \textbf{NAME(S)} \\ 
-    \href{http://www.google.com}{PROJECT GIT REPOSITORY}
+    \href{https://github.com/your-org/your-repo}{PROJECT GIT REPOSITORY}
 }% INFORMATION
 
 \begin{document}
@@ -15,67 +15,83 @@
 
 \section{Executive Summary and Abstract}
 
-\emph{Briefly} describe your project in a few sentences. Include the domain that you have considered, the technology that you have leveraged, and the conclusions that you've made.
+\emph{Briefly} describe your project in a few sentences. State which \textbf{agentic track} you chose (Agentic RAG / Deep Research, Code-Execution / Data Analysis Agent, Tool-Using / MCP Workflow Agent, or Multi-Agent System), the domain and local LLM you leveraged, your key design choices, and the main takeaways from your evaluation.
+
+\section{Motivation and Impact}
+
+Introduce the capability you built, the domain or problem space you targeted, and why an \textbf{agentic loop} (multi-step reasoning, tool use, and iteration) is necessary over a plain prompt or fixed single-shot pipeline. You are encouraged to use the \href{https://www.darpa.mil/about/heilmeier-catechism}{Heilmeier Catechism} to frame your objective, motivation, and potential impact.
 
 \section{Background and Related Work}
 
-Provide motivation, impact, and appropriate attribution to the software, data, and papers your system was built upon. Provide cited literature on the latest technologies that you have leveraged (beyond the simple RAG system), pros and cons of design decisions in LLMs, etc.  \\
+Provide appropriate attribution to the models, frameworks, datasets, tools, and papers your system builds upon. Discuss relevant literature and engineering trade-offs (e.g., agentic retrieval vs.\ single-shot RAG, CodeAct / sandboxed code execution, structured tool calling / MCP, multi-agent coordination, and local open-weight LLM constraints).
 
-Provide detailed perspectives of the data and its origin. What are the attributes of this data? Why is it interesting? Are there structured portions of the data that helps you with your chunking? Most importantly, provide a link and/or instructions on how anyone can obtain this data, since it is unlikely that you will be able to store it in your repositories.
+\section{Agentic Architecture and Methodology}
 
-\section{Methodology}
-
-This section details your algorithms. By percentage, we have broken it down as follows with a corresponding rubric. At the end of this section, include the link to your repository's README.md. It should be evident on how to replicate the LLM capability. Things that will help you is:
+This section details your system design and implementation. Include a \textbf{systems architecture diagram} showing how your front end, local LLM server, agent loop, tools/sandbox, and data backends interact. Explicitly cover:
 
 \begin{itemize}
-    \item \textbf{Dockerization}: Containerization of your application will allow TA's and Instructor to assess is reproducibility.
-    \item \textbf{Scripting}: Your Dockerfile can have a script that will automatically run every time you run \verb"docker run".
-    \item \textbf{Automated Download}: Inside your script, you should be able to automate the download and processing of the corpus. Provided you have appropriate attribution, you can either process the data in situ or use your own server space (or even Google Drive if it is less than 25GB) to host your processed dataset.
+    \item \textbf{Local Open-Weight LLM:} Which open-weight model(s) you served, where they run (GCP, NEU Explorer HPC, or local metal), and how you handle latency/context limits.
+    \item \textbf{Agentic Loop \& Tools (2--3+ Tools):} Describe the tools your agent dynamically chooses between (e.g., search/retrieval, sandboxed Python/SQL execution, filesystem/API/MCP tools), how tool schemas are defined, and how the loop handles multi-step iteration and error recovery.
+    \item \textbf{Verifiable Grounding:} Explain how your system exposes evidence so users and graders can verify outputs and catch hallucinations (clickable source/passage citations for RAG/research, or executed code, SQL/queries, and inspectable tool traces for code/workflow agents).
+    \item \textbf{Bounded Execution \& Sandboxing:} Detail your step/turn budgets, timeouts, termination conditions, and sandboxing strategy (especially if executing generated code or external tools).
+    \item \textbf{Multi-Agent Justification (if applicable):} If you pursued the Multi-Agent track, explain each agent's role and justify why multiple agents beat a single agent.
 \end{itemize}
 
-In this section, include the general approach that you have selected, the design decisions, and the considerations that have led to your implementation. Include any novel algorithm contributions that you required in training and deploying the system. \\
+At the end of this section, link to your repository's \verb"README.md" and explain how to reproduce your system:
 
+\begin{itemize}
+    \item \textbf{Dockerization}: Containerize your application so TAs and the instructor can reproduce your environment reliably.
+    \item \textbf{Scripting}: Provide a clear entry point (e.g., \verb"docker run" or \verb"docker compose up") that launches the local stack and front end.
+    \item \textbf{Automated Data/Environment Setup}: Automate downloading and indexing your corpus or setting up your databases/mocked tools (with proper attribution).
+\end{itemize}
 
-\section{Data and Data Analysis}
+\section{Data, Environment, and Exploratory Analysis}
 
-Describe the dataset that you have used in LLM RAG system, including proper citation of authorship, borrowed code, and website URL. Regarding scale, there should be enough rows / samples for the mining to be interesting and the conclusions to be statistically significant. More than 10,000 rows is generally sufficient in most cases (more is better). It must not be able to be intuited by hand, at least easily. \emph{Please analyze your data before implementation.} Understand the distributions of your data. Determine feature correlation with the label (if you have labels) and each other. \\
+Describe and cite the dataset(s), schemas, or tool environments your agent operates over, including authorship, license/attribution, and instructions/URLs to obtain them.
 
-\section{Results and Evaluation}
+\begin{itemize}
+    \item \textbf{Scale \& Complexity:} Ensure the problem is meaningfully challenging and cannot be trivially solved by hand or by a single LLM prompt (e.g., 1k--10k+ documents/entries for Agentic RAG / Deep Research, or non-trivial relational/scientific datasets and multi-tool workflows for Code-Execution and Tool/MCP tracks).
+    \item \textbf{Exploratory Analysis:} Analyze your data or task environment before implementation (distributions, document lengths, schema structure, edge cases, noise) and explain how those findings informed your chunking, tool design, or prompting.
+\end{itemize}
 
-Define the evaluation metrics you're using and why. Properly evaluate and draw conclusions. Determine the confidence you have in the outcomes of your processing and modeling. Ensure that you have subjective examples in this section as well.
+\section{Results, Baseline Evaluation, and Failure-Mode Analysis}
 
-\section{Conclusions and Future Work}
+Evaluate your agent quantitatively and qualitatively:
 
-Discuss what you've learned. How do you think it can be applied? If you had more time, what are the future directions? If there's literature on future directions, include them.
+\begin{itemize}
+    \item \textbf{Benchmark Test Set (20--50 Tasks):} Describe your evaluation suite and how tasks were constructed or sourced.
+    \item \textbf{Baseline Comparison:} Compare your agent against a simpler baseline (e.g., plain local LLM without tools, or single-shot top-$k$ RAG).
+    \item \textbf{Metrics:} Define and report metrics suited to your track (e.g., task success/pass rate, groundedness/citation accuracy, answer accuracy, latency, and average tool calls/steps).
+    \item \textbf{Qualitative Examples \& Failure-Mode Analysis:} Include concrete transcripts/examples of both successes and failures (e.g., tool-call errors, retrieval misses, step-budget exhaustion, or hallucinations) and discuss what caused them.
+\end{itemize}
+
+\section{Conclusions, Future Work, and Team Contributions}
+
+Summarize what you learned, where your system could be applied, and what you would improve next (citing relevant literature where helpful). Include a short \textbf{Team Contributions} subsection stating what each team member worked on.
 
 \section{Submission Guidelines}
 
-Your in-class delivery comprises 40\% of your project grade and the technical artifacts, demonstration, and real-time capabilities comprise 60\%. More details about the presentation breakdown can be found on the \href{https://course.ccs.neu.edu/cs6120sp27/}{website}. 
+Your documentation and in-class presentation comprise 40\% of your project grade, and your technical delivery, live demonstration, and engineering rigor comprise 60\%. Full details are on the \href{https://course.ccs.neu.edu/cs6120sp27/#/assignments/final-project}{course website}.
 
 \begin{description}
-    \item[40\% Documentation] Written and oral delivery of project rationale, justification, results, and conclusions. 
+    \item[40\% Documentation] Written and oral delivery of project rationale, architecture, evaluation, and conclusions.
     \begin{itemize}
-        \item 10\% Oral Delivery % (\href{https://docs.google.com/presentation/d/1VO-SAmfm3smmDhVn6AkyK-SZTDURDILz9xCFx_0OiAA}{Deck})
-        (\href{https://docs.google.com/presentation/d/1THS63CCLEqvzfadkNAwDTP2hCg9bLNnt9LdAo7dUWNc/edit?slide=id.p1#slide=id.p1}{Deck})
-        \item 30\% Written Summary (\href{https://www.overleaf.com/project/67d700c6739786050017acaa}{PDF})
+        \item 10\% Oral Delivery (3-minute pitch linked in the master presentation deck)
+        \item 30\% Written Report PDF (\href{https://course.ccs.neu.edu/cs6120sp27/tex/}{LaTeX template})
     \end{itemize}
-    \item[60\% Project Writeup PDF]  Demonstration, Code, and Corner Case Handling
+    \item[60\% Technical Delivery] Live Demonstration, Engineering Quality, and Corner-Case Handling
     \begin{itemize}
-        \item \textbf{Code and Data Provenance} There are two components that speak to the transparency of your work: verifiability and reproducibility. 
-
+        \item \textbf{Code and Data Provenance:}
         \begin{itemize}
-            \item \textbf{Verifiability} - If you are creating a RAG system, it is imperative that you provide the citation of how we may verify the LLM output. \textbf{Your LLM should not hallucinate, and it should know when it is not confident with the solution it has provided.} Provide a way for the user (instructor and TAs) to check the LLM for hallucinations through implementation. 
-
-            \item \textbf{Problem Complexity} - Data needs to be meaningfully challenging and unique. There are oftentimes at least 10k rows of meaningful amount of data
-
-            \item \textbf{Reproducibility} If someone wanted to, couuld they re-create your capability? Appropriately cite your dataset, which needn't be open source.
+            \item \textbf{Verifiability:} Every answer must be verifiable---clickable citations/passages for RAG/research, or executed code/queries and inspectable tool traces for code/workflow agents. Your system should avoid hallucinating and indicate low confidence or failure cleanly.
+            \item \textbf{Problem Complexity \& Agentic Depth:} Non-trivial data/environment complexity and a genuine agentic loop dynamically choosing across 2--3+ real tools with error recovery.
+            \item \textbf{Reproducibility:} Containerized setup, clear \verb"README.md", and properly cited/reproducible data or tool setup.
         \end{itemize}
-        These perspectives are intimately tied with the quality of your project. 
-        \item \textbf{Accessibility and Performance} The endpoint is open and is accessible to the public. It runs in a reasonable amount of time.
-        \item \textbf{Accuracy} In RAG systems, your LLM should \emph{not} hallucinate based on the confidence it has in the retrieved information. Your LLM application addresses any corner cases that are immediately glaring.
+        \item \textbf{Accessibility, Latency \& Bounded Execution:} Publicly accessible demo endpoint on presentation day, reasonable response latency, explicit step/turn limits, and safe sandboxing.
+        \item \textbf{Accuracy \& Groundedness:} Strong performance on your 20--50 task benchmark over a simpler baseline, with thoughtful handling of edge cases.
     \end{itemize}
 \end{description}
 
-Upload your PDF file, GCP (or other) Endpoint Link, and Github URL to \href{https://www.gradescope.com}{Gradescope} as a \emph{single} submission with all members of the team. On the top of the document, include the teammates and project repository. 
+Upload your PDF report, live demo endpoint link (GCP/HPC/other), and GitHub repository URL to \href{https://www.gradescope.com}{Gradescope} as a \emph{single} submission with all members of the team. Include all teammates and your repository link at the top of this document.
 
 \end{document}

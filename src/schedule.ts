@@ -333,7 +333,7 @@ export const scheduleData = [
     date: "April 19",
     topic: "Project Presentations",
     slidesLink: "https://docs.google.com/presentation/d/1cbfkMDNZVq5iklhuAhR1gzlYX29g2Ithx6TcYoTOKqA",
-    description: "Deploy and show off your domain-specific LLM and pitch your project! Review the guidelines on the Final Project page.",
+    description: "Deploy and show off your local-LLM agentic NLP system and pitch your project! Review the tracks and guidelines on the Final Project page.",
     lecturingTopics: [
       "Final Project Presentations",
       "Future Directions in NLP",

@@ -57,14 +57,14 @@ export const courseData = {
   projects: [
     {
       title: "Project Proposal",
-      description: "Submit a 2-page proposal outlining your chosen NLP application, dataset, and proposed architecture.",
+      description: "Submit a 2-page proposal outlining your chosen agentic track, tools/data, architecture, and baseline evaluation plan.",
       link: "/assignments/project-proposal",
       deadline: "Week 11",
       status: "Upcoming"
     },
     {
-      title: "Final Project: Creative NLP Application",
-      description: "Build and serve a functional NLP application using modern techniques (LLMs, RAG, Agents).",
+      title: "Final Project: Agentic NLP System",
+      description: "Build, evaluate, and serve a local-LLM agentic NLP system across one of four tracks (Agentic RAG, Code-Execution, Tool/MCP Workflow, or Multi-Agent).",
       link: "/assignments/final-project",
       deadline: "Week 14",
       status: "Upcoming"

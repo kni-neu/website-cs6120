@@ -1,57 +1,68 @@
-# Final Project Hub: Creative NLP Application
+# Final Project Hub: Build an Agentic NLP System
 
 ## Overview
-Welcome to the final project page. Retrieval Augmented Generation (RAG) is a framework for LLM powered systems that make use of external data sources. By doing so, RAG overcomes knowledge cutoff issues by leveraging external data sources to update the LLM’s understanding of the world.
+Welcome to the final project page. Rather than limiting the course project to a single-track Retrieval Augmented Generation (RAG) pipeline, you will design, build, evaluate, and serve a **real-time Agentic NLP System** powered by a **local open-weight LLM**.
 
-You will be executing a demonstration for your project orchestrates with LLMs and produces a finish project: a Retrieval Augmented Generative (RAG) system with data of your choosing. With your LLMs, you will pair it with common natural language processing techniques to retrieve information from a database. This laboratory may be helpful for getting your server up and running. It is likely that we will need to ensure that we have sufficient GPU resources. Refer to the earlier labs in the class.
+Keeping the LLM local (on GCP, Northeastern's Explorer HPC, or your own metal) is an intentional engineering constraint: it forces you to design strong retrieval, clean tool schemas, disciplined context management, and robust error recovery instead of relying on a frontier API to mask brittle architecture. Refer to the GCP, Docker/Apptainer, and LLM serving labs earlier in the course for setting up your inference server.
 
-## Project Parameters
+## Project Tracks
+Choose **one** of the following tracks for your project:
 
-RAG serves as an alternative to re-training or fine-training models, which is expensive and difficult, and would often require repeated re-training to regularly update the model with new information. Recency is one known knowledge cutoff issue and relate to several applications (e.g., news outlets). Another knowledge cutoff would be exposure to specific or esoteric domain knowledge subject matter (e.g., medical documents, documents in particular scientific fields). It is a more flexible and less expensive way to overcome knowledge cutoffs, and is simple to implement as it pertains mostly to inference.
+1. **Agentic RAG / Deep Research:** Operate over a substantial corpus (typically 1k–10k+ documents/entries) where the agent iteratively plans queries, retrieves, refines, and synthesizes answers rather than running a single-shot top-$k$ RAG pipeline.
+2. **Code-Execution / Data Analysis Agent (modern PAL / CodeAct):** Operate over structured data (e.g., SQLite/DuckDB, CSVs, scientific/financial datasets, or math/symbolic problems) by writing and executing code in a sandbox and iterating on errors and outputs.
+3. **Tool-Using / MCP Workflow Agent:** Connect a local LLM to a defined set of real tools (via Model Context Protocol (MCP) or custom Python tools — e.g., codebase, filesystem, APIs, databases) to complete multi-step tasks end-to-end.
+4. **Multi-Agent System *(optional stretch)*:** Coordinate multiple specialized agents (e.g., Planner + Worker + Verifier/Critic), provided you explicitly justify and empirically demonstrate why multiple agents outperform a single agent on your task.
 
-Feel free to pick any topic that you have data for. You can form groups of up to four but only submit one for the entire group. In your writeup, have a contributions sections denoting what each member worked on. Your solution needs to be entirely produced by code that you have written and models that you are serving.
+## Project Requirements
+You may work individually or in groups of **up to four** (one submission per team). Your writeup must include a **Contributions** section detailing what each member built, as well as a **systems architecture diagram**. Your solution must be produced by your own code and models you serve yourself.
 
-* Require a front end (e.g., through streamlit)
-* Provide a database that is no less than 10k entries
-* LLMs are entirely local (i.e., on GCP or metal) / native
-* Provide clickable citation to the data source (article and passage)
+To ensure projects are substantive (not thin prompt wrappers) and comparable across tracks, every project must satisfy the following:
 
-You may store your data in any backend (e.g., relational databases like SQL structures, knowledge graph, vector databases, key/value stores, etc.) You may orchestrate with any software (e.g., Airflow, Haystack, Ollama, Langchain, etc.) or implement your own. Your write-up must include a systems diagram of your system.
+* **Local Open-Weight LLM:** Core inference must run locally (on GCP, NEU Explorer HPC, or bare metal — no frontier closed-API shortcuts for core reasoning).
+* **True Agentic Loop + 2–3 Real Tools:** Your system must dynamically decide between **at least 2–3 real tools** (e.g., search/retrieval, sandboxed code execution, SQL/database queries, API/MCP tools) with multi-step iteration and error recovery — not a hardcoded single-shot pipeline.
+* **Verifiable Outputs (Grounding):** Every answer must expose its grounding so users and graders can check for hallucinations:
+  * *Agentic RAG / Deep Research:* clickable citations to the source document and passage.
+  * *Code / Workflow / Multi-Agent:* executed code, queries, and inspectable tool traces/outputs.
+* **Evaluation & Baseline Comparison:** Evaluate your agent on a **20–50 task test set** comparing it against a simpler baseline (e.g., plain local LLM or single-shot RAG). Report quantitative metrics (e.g., task success rate, groundedness/faithfulness, latency, average steps) along with a brief **failure-mode analysis**.
+* **Bounded Execution & Sandboxing:** Enforce explicit step/turn budgets and timeouts (and proper sandboxing if executing code) so local agents fail gracefully instead of looping indefinitely.
+* **Interactive Front End:** Provide a usable front end (e.g., Streamlit, Gradio, or a lightweight web UI) that shows both final answers and grounding/tool traces.
+* **Reproducible & Containerized:** Containerize your solution with Docker (or Apptainer where appropriate) and include automated setup/data instructions so TAs and the instructor can reproduce your system.
+
+You may store your data in any backend (SQL, DuckDB, knowledge graph, vector database, key/value store, etc.) and orchestrate with any framework (MCP, LangGraph, Ollama, vLLM, Haystack, or a custom Python harness).
 
 ## Submission Instructions
-Commit all your code to your repository, and submit via Gradescope – one submission per team – along with the following artifacts.
+Commit all your code to your repository, and submit via Gradescope — **one submission per team** — along with the following artifacts:
 
-* Project Writeup (PDF Format)
-    * Click on [project_template.tex](https://course.ccs.neu.edu/cs6120sp27/tex/) to edit your project. In that link, you will also find an includes folder.
-    * Review the [Heilmeier Catechism](https://www.darpa.mil/about/heilmeier-catechism)
-* Slides Linked to Master Deck
-    * Link your slide deck to the master presentation slide deck on slide 2
-    * Your elevator pitch for your work should be at most three minutes. We will be strict on timelines.
-* Project Repository (Github Repository via Link)
-    * Include a README.md on how to setup and run the project. This should be straightforward.
-    * Containerize your solution with Docker so we don’t need specific libraries or software.
-* Demonstration (DNS unnecessary)
-    * This will need to be up on presentation day. Ensure that we can access your server (which can be an IP address)
+* **Project Writeup (PDF Format)**
+  * Use [project-template.tex](https://course.ccs.neu.edu/cs6120sp27/tex/) (includes folder is in the same directory).
+  * Review the [Heilmeier Catechism](https://www.darpa.mil/about/heilmeier-catechism) when framing your motivation and impact.
+* **Slides Linked to Master Deck**
+  * Link your slide deck to the master presentation slide deck on slide 2.
+  * Your elevator pitch should be **at most three minutes**. We will be strict on timelines.
+* **Project Repository (GitHub URL)**
+  * Include a clear `README.md` explaining how to set up, download/prepare data, and run the project.
+  * Containerize your solution with Docker so graders do not need to manually install environment-specific libraries.
+* **Live Demonstration (DNS unnecessary)**
+  * Your interactive server must be up and reachable on presentation day (an IP address or tunneled endpoint is fine).
 
-## Rubric and Criterion
-There are two components your project: its presentation and your technical delivery. This delivery will come in the form of a real-time demonstration of your engineering. In order to receive credit, your must have a real-time inference component. The delineation between the two contributions will be graded on the following.
+## Rubric and Criteria
+There are two components to your project grade: **Documentation & Presentation (40%)** and **Technical Delivery (60%)**. To receive technical credit, your system must include a working real-time local inference and tool-use demonstration.
 
-### 40% : Documentation : Written and oral delivery of project rationale and justification of approach
-* Project Writeup - [PDF template](https://course.ccs.neu.edu/cs6120sp27/pdfs/project-description.pdf) (30%)
-    * Motivation and Impact: A future iteration of this project can make a difference
-    * Background and Related Work: Project is well-researched within and beyond course scope
-    * Modeling Methodology: Robustness to pitfalls like class imbalance and overfitting
-    * Evaluation and Analysis: Justification of the approach is sound
-* Oral Delivery Slide Deck (10%)
+### 40% : Documentation — Written and Oral Delivery
+* **Project Writeup — [PDF template](https://course.ccs.neu.edu/cs6120sp27/pdfs/project-description.pdf) (30%)**
+  * *Motivation & Impact:* Clear problem framing (Heilmeier Catechism) and track choice.
+  * *Background & Related Work:* Well-researched grounding in relevant LLM/agent literature and data/tool provenance.
+  * *Agentic Architecture & Methodology:* Clear systems diagram, tool design, loop/termination logic, error recovery, and sandboxing.
+  * *Evaluation & Failure-Mode Analysis:* Rigorous 20–50 task benchmark against a simpler baseline, with quantitative metrics and concrete failure cases.
+* **Oral Delivery & Slide Deck (10%)**
 
-### 60% : Technical : Demonstration of your work, handling of corner cases, technical correctness
-* Accessibilty and Performance: The endpoint is open and is accessible to the public. Results arrive in a reasonble time, and path to additional scaling is apparent
-* Problem Complexity and Data Scale: Data needs to be meaningfully challenging and unique. There are oftentimes at least 10k rows of meaningful amount of data
-* Accuracy (Quality): Do we have confidence that the LLM will not hallucinate?
-* Code / Data Provenance: Algorithms must be replicable and containerized. Ensure your RAG introduces
-    * Reproducibility: If someone wanted to, couuld they re-create your capability? Appropriately cite your dataset, which needn’t be open source.
-    * Verifiability: Can we follow citations to the appropriate article
-
+### 60% : Technical — Live Demo, Engineering Quality, and Corner-Case Handling
+* **Accessibility, Latency & Bounded Execution:** The endpoint is accessible during demo, responds in a reasonable time, enforces step/turn limits, and handles timeouts/errors gracefully.
+* **Problem Complexity & Track Depth:** Non-trivial data scale (e.g., 1k–10k+ docs for RAG or meaningfully complex schemas/tool environments) and genuine multi-step reasoning across 2–3+ tools.
+* **Accuracy & Groundedness:** Outputs are accurate, avoid ungrounded hallucinations, and handle edge cases or low-confidence situations appropriately.
+* **Code / Data Provenance:**
+  * *Reproducibility:* Containerized setup, clear `README.md`, and cited/accessible datasets or mockable tool environments.
+  * *Verifiability:* Graders can directly inspect citations, executed code/queries, and tool traces to verify every claim.
 
 ---
 *CS 6120 / Spring 2027 / Northeastern University*

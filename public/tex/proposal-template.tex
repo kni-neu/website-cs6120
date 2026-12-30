@@ -1,0 +1,48 @@
+\documentclass[paper=a4, fontsize=11pt]{scrartcl} % A4 paper and 11pt font size
+
+\newcommand{\assignment}{Project Proposal Template}
+\newcommand{\duedate}{March 29, 2027}
+\input{include/hw-template.tex}
+\author{
+    \textbf{NAME(S)} \\ 
+    \href{mailto:your.email@northeastern.edu}{E-MAIL(S)}
+}% INFORMATION
+
+\begin{document}
+
+\maketitle % Print the title
+
+This document should be two to three pages maximum. Highlight the agentic track you have chosen, the problem and data/environment you will work with, and how you will build and evaluate your local-LLM agent. For full project requirements, see the \href{https://course.ccs.neu.edu/cs6120sp27/#/assignments/final-project}{course website}.
+
+\section{Selected Track and Proposed Objective}
+
+State which project track you are pursuing (\textbf{Agentic RAG / Deep Research}, \textbf{Code-Execution / Data Analysis Agent}, \textbf{Tool-Using / MCP Workflow Agent}, or \textbf{Multi-Agent System}) and provide a concise one- to two-sentence objective stating the problem you are solving.
+
+\section{Background and Motivation}
+
+The \href{https://www.darpa.mil/about/heilmeier-catechism}{Heilmeier Catechism} is a useful framework when proposing problems to a skeptical audience. Motivate your problem, describe why it matters and who is affected, and explain why it requires a multi-step \textbf{agentic loop} rather than a single prompt or fixed pipeline. Cite any relevant papers or tools you plan to build upon.
+
+\section{Data, Environment, and Tools}
+
+Describe the dataset(s) or environment your agent will operate on, how to obtain/access it, its scale and structure, and what makes the task challenging. List the \textbf{2--3+ real tools} your agent will dynamically select between (e.g., hybrid/vector search, sandboxed Python/SQL execution, filesystem/API/MCP tools).
+
+\section{Proposed Agentic Architecture and Evaluation Plan}
+
+Briefly address each of the following design decisions:
+
+\begin{itemize}
+    \item \textbf{Local Open-Weight LLM:} Which open-weight model(s) you plan to serve and where (GCP, NEU Explorer HPC, or local metal).
+    \item \textbf{Agentic Loop \& Error Recovery:} How your agent plans steps, invokes tools, observes outputs, and recovers from tool or retrieval errors.
+    \item \textbf{Bounded Execution \& Sandboxing:} Your planned step/turn budget, timeouts, and sandboxing strategy (if executing code or external actions).
+    \item \textbf{Verifiable Grounding:} How users and graders will verify outputs (clickable source/passage citations and/or executed code, queries, and inspectable tool traces).
+    \item \textbf{Data / Tool Pre-processing:} Any chunking, indexing, schema preparation, or tool-wrapper engineering required.
+    \item \textbf{Evaluation \& Baseline (20--50 Tasks):} Your planned 20--50 task test set, the simpler baseline you will compare against (e.g., plain local LLM or single-shot RAG), and the metrics you will report (e.g., success rate, groundedness, latency/steps).
+\end{itemize}
+
+You may work on this project individually or in groups of up to four.
+
+\section{Submission Guidelines}
+
+Upload your PDF file to \href{https://www.gradescope.com}{Gradescope} as a \emph{single} submission with all members of the team. At the top of the document, include all teammates and their Northeastern emails. \emph{Keep your proposal to at most three pages.}
+
+\end{document}
