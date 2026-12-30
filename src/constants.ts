@@ -40,17 +40,6 @@ export const courseData = {
        image: "/images/vineeth.jpeg",
        linkedin: "https://www.linkedin.com/in/vineeth-sakhamuru/",
        github: "https://github.com/vineeth-sakhamuru"
-    },
-    {
-       name: "Zhengqi Hou",
-       slug: "zhengqi-hou",
-       email: "hou.zhengq@northeastern.edu",
-       role: "Teaching Assistant",
-       officeHours: "Wed 12:30-2:30pm, Teams",
-       officeHoursLink: "https://teams.microsoft.com/meet/254020110120849?p=c0OGY2TlOUIzkpPBwP",
-       image: "/images/zhengqi.jpg",
-       linkedin: "https://www.linkedin.com/in/fr3dh/",
-       github: "https://github.com/fr3dh"
     }
   ],
   announcements: [
