@@ -46,17 +46,29 @@ export function Hero() {
             </Link>
           </div>
           
-          <div className="grid grid-cols-2 gap-8 border-t border-gray-200 pt-8">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 border-t border-gray-200 pt-8">
             <div>
               <span className="text-xs uppercase tracking-widest text-gray-400 font-bold block mb-2">Location</span>
               <p className="text-sm font-medium flex items-center gap-2">
-                <MapPinned className="w-4 h-4 text-brand-red" />
+                <MapPinned className="w-4 h-4 text-brand-red shrink-0" />
                 {courseData.location}
               </p>
             </div>
             <div>
               <span className="text-xs uppercase tracking-widest text-gray-400 font-bold block mb-2">Schedule</span>
               <p className="text-sm font-medium">{courseData.time}</p>
+            </div>
+            <div>
+              <span className="text-xs uppercase tracking-widest text-gray-400 font-bold block mb-2">Platforms</span>
+              <p className="text-sm font-bold flex items-center gap-2">
+                <a href={courseData.teamsLink} target="_blank" rel="noreferrer" className="text-brand-red hover:underline underline-offset-4">
+                  Teams
+                </a>
+                <span className="text-gray-300">·</span>
+                <a href={courseData.gradescopeLink} target="_blank" rel="noreferrer" className="text-brand-red hover:underline underline-offset-4">
+                  Gradescope
+                </a>
+              </p>
             </div>
           </div>
         </motion.div>

@@ -61,6 +61,14 @@ export function Footer() {
               <Mail className="w-4 h-4 text-brand-red shrink-0" />
               <span className="text-gray-500">{courseData.instructor.email}</span>
             </div>
+            <div className="flex items-center gap-3">
+              <Globe className="w-4 h-4 text-brand-red shrink-0" />
+              <span className="text-gray-500">
+                <a href={courseData.teamsLink} target="_blank" rel="noreferrer" className="hover:text-brand-red transition-colors font-medium">Teams</a>
+                {" · "}
+                <a href={courseData.gradescopeLink} target="_blank" rel="noreferrer" className="hover:text-brand-red transition-colors font-medium">Gradescope</a>
+              </span>
+            </div>
           </div>
         </div>
       </div>

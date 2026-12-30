@@ -10,6 +10,8 @@ export const courseData = {
   crn: "41663",
   time: "Mon 4:00-7:20pm",
   location: "San Jose Room 902",
+  teamsLink: "https://teams.cloud.microsoft/l/team/19%3A4wVG5CjiXisRkrCZI4aKWNd47ohRGHNLTmOXvZDa5CQ1%40thread.tacv2/conversations?groupId=ad396f77-c403-405e-a0f0-29d908c9a326&tenantId=a8eec281-aaa3-4dae-ac9b-9a398b9215e7",
+  gradescopeLink: "https://www.gradescope.com",
   instructor: {
     name: "Karl Ni",
     slug: "karl-ni",

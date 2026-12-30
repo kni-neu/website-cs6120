@@ -22,3 +22,7 @@ Grading is based on a mix of individual and group efforts across projects and pa
 | Final Exam | 30% |
 
 Labs must be turned in by the following lecture. Late assignments will have 3 point deductions each weekday until the following lecture. You must notify instructional staff (via e-mail) ahead of any absences.
+
+## Communication & Submissions
+- **Microsoft Teams ([General | CS 6120 (Spring 2027)](https://teams.cloud.microsoft/l/team/19%3A4wVG5CjiXisRkrCZI4aKWNd47ohRGHNLTmOXvZDa5CQ1%40thread.tacv2/conversations?groupId=ad396f77-c403-405e-a0f0-29d908c9a326&tenantId=a8eec281-aaa3-4dae-ac9b-9a398b9215e7)):** Course announcements, questions, and discussion.
+- **Gradescope ([gradescope.com](https://www.gradescope.com)):** Turn in all homework and lab assignments here.
