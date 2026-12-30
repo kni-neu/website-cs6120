@@ -34,7 +34,7 @@ You may store your data in any backend (SQL, DuckDB, knowledge graph, vector dat
 Commit all your code to your repository, and submit via Gradescope — **one submission per team** — along with the following artifacts:
 
 * **Project Writeup (PDF Format)**
-  * Use [project-template.tex](https://course.ccs.neu.edu/cs6120sp27/tex/) (includes folder is in the same directory).
+  * Use [project-template.tex](https://github.com/kni-neu/hw-labs-cs6120/tree/main/Project) (the `include/` folder is in the same directory).
   * Review the [Heilmeier Catechism](https://www.darpa.mil/about/heilmeier-catechism) when framing your motivation and impact.
 * **Slides Linked to Master Deck**
   * Link your slide deck to the master presentation slide deck on slide 2.
@@ -49,8 +49,8 @@ Commit all your code to your repository, and submit via Gradescope — **one sub
 There are two components to your project grade: **Documentation & Presentation (40%)** and **Technical Delivery (60%)**. To receive technical credit, your system must include a working real-time local inference and tool-use demonstration.
 
 ### 40% : Documentation — Written and Oral Delivery
-* **Project Writeup — [PDF template](https://course.ccs.neu.edu/cs6120sp27/pdfs/project-description.pdf) (30%)**
-  * *Motivation & Impact:* Clear problem framing (Heilmeier Catechism) and track choice.
+* **Project Writeup — [PDF template](https://github.com/kni-neu/hw-labs-cs6120/blob/PDFs/Project/project-template.pdf) (30%)**
+  * *Motivation & Impact:* Clear problem framing and track choice.
   * *Background & Related Work:* Well-researched grounding in relevant LLM/agent literature and data/tool provenance.
   * *Agentic Architecture & Methodology:* Clear systems diagram, tool design, loop/termination logic, error recovery, and sandboxing.
   * *Evaluation & Failure-Mode Analysis:* Rigorous 20–50 task benchmark against a simpler baseline, with quantitative metrics and concrete failure cases.

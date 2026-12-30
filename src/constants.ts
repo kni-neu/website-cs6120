@@ -86,8 +86,8 @@ const firstLectureDate =
   (scheduleData.find((w: any) => w.lecturingTopics) as any)?.date ?? scheduleData[0].date;
 
 const projectPdf: Record<string, string> = {
-  "project-proposal": "pdfs/project-proposal.pdf",
-  "final-project": "pdfs/project-description.pdf",
+  "project-proposal": "https://github.com/kni-neu/hw-labs-cs6120/blob/PDFs/Project/proposal-template.pdf",
+  "final-project": "https://github.com/kni-neu/hw-labs-cs6120/blob/PDFs/Project/project-template.pdf",
 };
 
 const allGradedItems = scheduleData.flatMap((w: any) => {
