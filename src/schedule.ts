@@ -29,7 +29,7 @@ export const scheduleData = [
     week: 3,
     date: "February 1",
     topic: "Language Classification",
-    slidesLink: "https://docs.google.com/presentation/d/1-Bzqkk1iuivIO4sHUYm_oXOuc1Juoy_K5Rnkf6Did68",
+    slidesLink: "https://docs.google.com/presentation/d/1PcGjQpubxMa2L7CYP4nBa8oKeIcQvYdfvwS9tk4P-cs"
     description: "Building upon our review of machine learning, we discuss strategies in feature extraction and generation. Particularly as creating a vocabulary can explode required memory space, our featurization includes NLP-specific techniques (e.g., tokenization, lemmatization, etc.). This week also marks the first week of required reading of seminal papers and recent breakthroughs.",
     lecturingTopics: [
       "Building Vocabulary with Stopwords and Stemming",
